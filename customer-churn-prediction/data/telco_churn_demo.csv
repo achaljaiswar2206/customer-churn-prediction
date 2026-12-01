@@ -1,0 +1,1201 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,InternetService,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+C00000,Female,0,Yes,No,49,Yes,Fiber optic,Month-to-month,No,Mailed check,47.85,2378.65,No
+C00001,Male,0,No,No,20,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),110.0,2053.02,No
+C00002,Male,1,Yes,No,19,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),112.32,,Yes
+C00003,Female,0,No,No,9,Yes,DSL,Month-to-month,No,Electronic check,80.76,782.55,No
+C00004,Female,1,No,No,0,Yes,Fiber optic,One year,No,Bank transfer (automatic),91.15,0.0,No
+C00005,Male,0,Yes,Yes,36,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),120.0,4449.61,No
+C00006,Female,1,Yes,No,72,Yes,Fiber optic,Two year,No,Bank transfer (automatic),117.28,8439.11,No
+C00007,Male,0,No,Yes,16,Yes,DSL,Month-to-month,Yes,Credit card (automatic),100.95,1622.02,No
+C00008,Female,0,No,No,32,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),83.42,2759.42,No
+C00009,Female,0,No,No,68,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),78.27,5307.73,No
+C00010,Male,0,No,No,56,Yes,DSL,One year,No,Credit card (automatic),91.18,5120.18,No
+C00011,Male,0,No,No,0,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),107.4,71.93,No
+C00012,Male,1,No,No,36,Yes,DSL,Month-to-month,No,Mailed check,67.23,2302.5,Yes
+C00013,Male,1,Yes,No,10,Yes,DSL,Month-to-month,No,Electronic check,63.22,609.38,Yes
+C00014,Male,0,No,No,18,Yes,Fiber optic,Two year,No,Mailed check,115.33,2142.27,No
+C00015,Male,0,Yes,Yes,17,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),120.0,2045.25,No
+C00016,Male,0,Yes,Yes,44,Yes,DSL,Month-to-month,Yes,Credit card (automatic),53.27,2461.27,No
+C00017,Female,0,Yes,No,14,Yes,No,Two year,No,Credit card (automatic),30.42,299.81,No
+C00018,Male,0,Yes,Yes,18,No,DSL,Month-to-month,No,Bank transfer (automatic),80.77,1318.66,No
+C00019,Female,0,Yes,No,16,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),99.16,1648.13,No
+C00020,Male,0,No,Yes,26,Yes,Fiber optic,Two year,No,Credit card (automatic),73.94,1991.7,No
+C00021,Female,0,Yes,Yes,47,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),120.0,5624.54,No
+C00022,Female,1,Yes,No,29,Yes,Fiber optic,Month-to-month,No,Electronic check,97.55,2860.98,No
+C00023,Male,0,Yes,Yes,23,Yes,DSL,Month-to-month,No,Bank transfer (automatic),85.28,2021.06,No
+C00024,Male,1,No,No,37,Yes,No,Month-to-month,No,Mailed check,80.97,2930.78,No
+C00025,Male,0,No,No,44,Yes,Fiber optic,Two year,No,Bank transfer (automatic),75.77,3277.33,No
+C00026,Female,0,No,Yes,1,Yes,No,One year,No,Bank transfer (automatic),34.79,49.97,No
+C00027,Male,0,Yes,No,64,Yes,Fiber optic,One year,Yes,Mailed check,55.67,3635.21,No
+C00028,Male,0,No,No,66,Yes,No,Month-to-month,No,Mailed check,32.69,2064.26,No
+C00029,Female,0,No,No,43,Yes,Fiber optic,One year,No,Electronic check,49.78,2124.7,No
+C00030,Female,1,Yes,No,41,No,Fiber optic,One year,No,Mailed check,105.7,4314.16,No
+C00031,Female,0,No,No,50,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),97.5,4908.44,No
+C00032,Female,0,Yes,No,32,Yes,Fiber optic,Two year,Yes,Bank transfer (automatic),80.07,2561.54,No
+C00033,Male,0,No,No,26,Yes,Fiber optic,One year,No,Credit card (automatic),84.49,2153.07,No
+C00034,Male,0,No,No,25,Yes,Fiber optic,One year,Yes,Credit card (automatic),106.04,2750.89,Yes
+C00035,Female,0,Yes,No,11,Yes,DSL,Month-to-month,No,Credit card (automatic),43.61,436.57,Yes
+C00036,Male,0,No,No,61,Yes,Fiber optic,Month-to-month,Yes,Electronic check,92.1,5594.73,No
+C00037,Male,0,Yes,No,23,Yes,DSL,One year,No,Mailed check,89.49,1930.95,No
+C00038,Female,0,Yes,No,20,Yes,No,One year,No,Electronic check,18.0,302.91,No
+C00039,Male,1,No,No,70,Yes,DSL,Month-to-month,Yes,Electronic check,89.12,6279.69,No
+C00040,Female,0,No,No,36,Yes,DSL,Month-to-month,No,Electronic check,30.15,1111.05,No
+C00041,Male,0,No,Yes,45,Yes,Fiber optic,Two year,No,Mailed check,84.06,3830.66,No
+C00042,Male,0,No,Yes,17,Yes,Fiber optic,Month-to-month,No,Electronic check,57.92,1028.72,Yes
+C00043,Female,0,Yes,No,20,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),120.0,2567.02,No
+C00044,Female,0,No,No,53,Yes,No,One year,No,Bank transfer (automatic),18.0,894.17,No
+C00045,Male,1,No,No,32,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),30.75,854.45,Yes
+C00046,Female,0,No,Yes,10,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),90.33,819.26,No
+C00047,Male,0,No,No,60,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),76.66,4543.31,No
+C00048,Male,0,No,No,29,Yes,Fiber optic,Two year,No,Electronic check,49.38,1354.07,No
+C00049,Male,0,No,No,48,Yes,Fiber optic,Month-to-month,No,Mailed check,100.15,4814.69,No
+C00050,Male,0,Yes,No,24,Yes,DSL,One year,No,Mailed check,22.21,633.25,No
+C00051,Female,1,Yes,No,40,Yes,Fiber optic,Two year,Yes,Bank transfer (automatic),61.09,2566.77,No
+C00052,Female,0,Yes,No,56,Yes,Fiber optic,One year,No,Bank transfer (automatic),72.62,4107.06,No
+C00053,Female,0,No,No,64,Yes,DSL,Month-to-month,No,Credit card (automatic),92.06,6063.14,No
+C00054,Female,1,No,No,15,Yes,No,Month-to-month,Yes,Bank transfer (automatic),69.39,1012.34,No
+C00055,Female,0,Yes,No,49,Yes,Fiber optic,Month-to-month,Yes,Electronic check,114.57,5483.33,No
+C00056,Male,1,No,No,66,Yes,DSL,One year,Yes,Bank transfer (automatic),68.17,4583.47,No
+C00057,Female,0,No,Yes,46,Yes,Fiber optic,Two year,No,Credit card (automatic),26.32,1063.63,No
+C00058,Male,0,Yes,Yes,10,No,DSL,One year,No,Bank transfer (automatic),81.77,757.3,No
+C00059,Male,0,Yes,No,13,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),108.76,1455.49,Yes
+C00060,Male,0,No,No,14,No,Fiber optic,Month-to-month,Yes,Electronic check,117.84,1641.57,Yes
+C00061,Male,1,Yes,No,7,Yes,DSL,Two year,No,Electronic check,83.57,569.71,No
+C00062,Female,0,No,Yes,55,Yes,DSL,Month-to-month,Yes,Electronic check,42.26,2229.84,No
+C00063,Male,0,No,No,70,Yes,Fiber optic,Two year,No,Electronic check,73.87,5170.04,No
+C00064,Female,0,No,Yes,37,Yes,DSL,Month-to-month,Yes,Mailed check,120.0,4520.29,Yes
+C00065,Female,0,Yes,No,43,Yes,Fiber optic,One year,Yes,Credit card (automatic),51.58,2219.54,No
+C00066,Male,0,No,No,56,Yes,Fiber optic,Two year,Yes,Mailed check,58.3,3198.38,No
+C00067,Female,1,Yes,No,30,Yes,DSL,Month-to-month,No,Bank transfer (automatic),95.56,2767.0,No
+C00068,Female,0,Yes,No,34,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),76.22,2526.71,No
+C00069,Female,0,Yes,No,42,Yes,DSL,Two year,No,Credit card (automatic),42.46,1814.71,No
+C00070,Male,0,Yes,No,22,No,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),120.0,2667.49,Yes
+C00071,Female,0,Yes,No,4,Yes,DSL,Month-to-month,Yes,Credit card (automatic),83.53,270.08,No
+C00072,Female,1,No,No,41,Yes,No,Month-to-month,Yes,Mailed check,27.45,948.59,Yes
+C00073,Female,0,Yes,No,60,Yes,DSL,Month-to-month,Yes,Mailed check,43.36,2635.2,No
+C00074,Male,0,No,No,5,Yes,Fiber optic,One year,Yes,Mailed check,120.0,528.18,No
+C00075,Female,0,Yes,Yes,15,Yes,DSL,Month-to-month,No,Credit card (automatic),71.39,1125.97,No
+C00076,Female,1,Yes,Yes,19,Yes,DSL,Month-to-month,Yes,Mailed check,106.93,1971.18,Yes
+C00077,Female,0,No,Yes,58,Yes,Fiber optic,Two year,No,Credit card (automatic),109.34,6262.69,No
+C00078,Male,0,No,No,36,Yes,Fiber optic,Month-to-month,Yes,Electronic check,73.98,2675.53,No
+C00079,Male,0,No,No,39,Yes,No,Month-to-month,Yes,Electronic check,24.18,1131.64,No
+C00080,Male,0,No,No,47,Yes,DSL,One year,No,Bank transfer (automatic),108.16,5143.44,No
+C00081,Female,0,Yes,Yes,20,Yes,DSL,Two year,No,Credit card (automatic),,2182.1,No
+C00082,Female,0,Yes,Yes,52,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),40.08,2112.87,No
+C00083,Male,0,No,No,2,Yes,Fiber optic,Two year,Yes,Mailed check,100.74,61.39,No
+C00084,Male,0,No,No,8,Yes,No,Month-to-month,No,Electronic check,33.97,181.97,No
+C00085,Male,0,Yes,No,59,Yes,No,Month-to-month,Yes,Mailed check,18.0,861.13,No
+C00086,Female,0,Yes,No,48,No,No,Two year,Yes,Mailed check,43.54,2228.31,No
+C00087,Female,1,No,No,12,Yes,DSL,Two year,No,Mailed check,38.26,581.31,No
+C00088,Male,0,No,Yes,32,No,Fiber optic,One year,No,Credit card (automatic),75.34,2442.31,No
+C00089,Male,0,Yes,No,3,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),67.04,211.93,No
+C00090,Female,0,Yes,No,49,Yes,DSL,Month-to-month,Yes,Credit card (automatic),59.51,2791.86,No
+C00091,Male,1,No,No,55,Yes,Fiber optic,Month-to-month,Yes,Electronic check,85.21,4669.01,Yes
+C00092,Male,0,Yes,Yes,20,Yes,DSL,Two year,Yes,Electronic check,46.61,1075.59,No
+C00093,Female,0,Yes,No,25,Yes,DSL,Two year,No,Mailed check,111.33,2793.76,No
+C00094,Male,1,Yes,No,17,Yes,No,Month-to-month,No,Bank transfer (automatic),49.33,793.44,No
+C00095,Female,0,No,No,28,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),116.86,3131.43,No
+C00096,Female,0,Yes,No,19,Yes,No,Month-to-month,Yes,Mailed check,33.0,737.42,No
+C00097,Male,0,Yes,Yes,18,Yes,DSL,Month-to-month,Yes,Electronic check,58.28,1043.43,No
+C00098,Male,0,Yes,No,31,Yes,DSL,One year,Yes,Mailed check,115.96,3454.22,No
+C00099,Female,0,No,No,62,Yes,DSL,One year,No,Credit card (automatic),57.55,3494.16,No
+C00100,Male,0,Yes,Yes,55,Yes,DSL,Month-to-month,Yes,Credit card (automatic),67.54,3612.5,No
+C00101,Female,0,Yes,No,21,Yes,Fiber optic,One year,No,Credit card (automatic),105.0,2194.46,No
+C00102,Male,0,Yes,No,68,No,DSL,Two year,No,Bank transfer (automatic),41.06,2808.67,No
+C00103,Female,1,No,No,15,Yes,Fiber optic,Month-to-month,No,Electronic check,104.78,1531.44,No
+C00104,Male,0,No,Yes,66,Yes,No,Month-to-month,Yes,Credit card (automatic),51.58,3466.44,No
+C00105,Male,0,No,Yes,22,Yes,Fiber optic,Month-to-month,No,Electronic check,118.73,2618.36,Yes
+C00106,Male,0,Yes,No,39,Yes,DSL,Month-to-month,No,Mailed check,94.25,3760.73,No
+C00107,Male,0,No,No,14,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),119.5,1644.42,No
+C00108,Female,0,Yes,No,55,No,Fiber optic,One year,Yes,Bank transfer (automatic),84.24,4876.83,No
+C00109,Male,0,No,No,23,Yes,Fiber optic,Month-to-month,Yes,Electronic check,65.43,1459.73,No
+C00110,Female,1,Yes,No,63,Yes,DSL,Month-to-month,No,Bank transfer (automatic),120.0,7487.73,No
+C00111,Male,0,No,No,6,Yes,Fiber optic,Two year,No,Electronic check,48.83,210.88,No
+C00112,Male,0,No,Yes,36,Yes,Fiber optic,Month-to-month,Yes,Mailed check,51.34,1831.36,No
+C00113,Female,1,Yes,Yes,11,Yes,DSL,One year,Yes,Credit card (automatic),86.13,809.87,No
+C00114,Male,0,No,Yes,64,Yes,DSL,One year,Yes,Mailed check,112.62,7231.25,No
+C00115,Male,0,Yes,No,30,Yes,No,Two year,Yes,Credit card (automatic),41.74,1099.78,No
+C00116,Female,0,Yes,Yes,49,No,DSL,One year,No,Bank transfer (automatic),96.98,4764.95,No
+C00117,Female,0,Yes,Yes,64,Yes,DSL,Two year,No,Bank transfer (automatic),22.1,1306.3,No
+C00118,Female,0,No,No,39,Yes,DSL,One year,Yes,Bank transfer (automatic),59.51,2290.39,No
+C00119,Female,1,Yes,Yes,4,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),40.15,208.96,Yes
+C00120,Female,0,No,Yes,16,Yes,Fiber optic,Month-to-month,No,Electronic check,106.51,1888.48,No
+C00121,Male,0,No,No,15,Yes,DSL,Month-to-month,No,Credit card (automatic),33.32,413.56,Yes
+C00122,Male,0,No,No,66,Yes,Fiber optic,Month-to-month,No,Mailed check,55.05,3621.27,No
+C00123,Female,1,No,No,66,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),99.85,,No
+C00124,Male,0,Yes,No,34,Yes,DSL,Month-to-month,No,Bank transfer (automatic),98.55,3281.11,No
+C00125,Male,0,No,Yes,64,Yes,No,Month-to-month,Yes,Bank transfer (automatic),33.03,2056.72,No
+C00126,Female,0,Yes,No,17,Yes,DSL,Month-to-month,No,Mailed check,86.25,1532.18,No
+C00127,Male,0,No,No,49,Yes,DSL,Month-to-month,Yes,Credit card (automatic),85.44,4147.52,No
+C00128,Male,0,Yes,No,28,Yes,No,One year,Yes,Electronic check,31.61,1065.03,No
+C00129,Male,0,No,No,17,No,Fiber optic,One year,No,Bank transfer (automatic),59.63,1046.99,No
+C00130,Male,0,No,No,18,Yes,DSL,Two year,No,Bank transfer (automatic),86.12,1469.36,No
+C00131,Male,0,No,No,30,No,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),102.33,3040.56,No
+C00132,Female,0,Yes,No,24,Yes,Fiber optic,Two year,Yes,Electronic check,109.35,2560.25,Yes
+C00133,Male,0,No,Yes,15,Yes,DSL,One year,Yes,Mailed check,79.8,1261.01,Yes
+C00134,Male,0,Yes,No,24,Yes,Fiber optic,Month-to-month,No,Electronic check,57.79,1255.86,Yes
+C00135,Female,0,Yes,No,9,Yes,Fiber optic,Two year,Yes,Bank transfer (automatic),104.26,,No
+C00136,Male,0,Yes,No,70,Yes,DSL,Month-to-month,No,Bank transfer (automatic),71.97,4990.58,No
+C00137,Female,0,No,No,27,Yes,Fiber optic,One year,No,Bank transfer (automatic),74.93,2077.75,No
+C00138,Female,0,No,Yes,7,Yes,Fiber optic,One year,No,Credit card (automatic),79.63,656.05,No
+C00139,Female,0,No,No,42,Yes,DSL,Month-to-month,No,Mailed check,54.74,2409.52,No
+C00140,Male,0,Yes,No,64,Yes,No,One year,No,Mailed check,59.22,3832.46,No
+C00141,Female,0,Yes,No,26,Yes,Fiber optic,Month-to-month,Yes,Mailed check,,1333.67,No
+C00142,Female,1,No,No,61,Yes,Fiber optic,Month-to-month,No,Electronic check,62.16,3855.33,No
+C00143,Female,0,Yes,Yes,44,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),78.78,3374.76,No
+C00144,Male,0,Yes,No,53,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),120.0,6212.43,No
+C00145,Male,0,No,No,21,No,DSL,Month-to-month,Yes,Mailed check,98.36,2100.49,No
+C00146,Female,0,Yes,No,2,Yes,No,One year,No,Credit card (automatic),18.0,0.0,No
+C00147,Female,0,No,Yes,25,Yes,Fiber optic,Month-to-month,Yes,Electronic check,120.0,2994.78,No
+C00148,Male,0,No,No,67,Yes,Fiber optic,Month-to-month,Yes,Electronic check,120.0,8049.57,No
+C00149,Female,1,No,Yes,57,Yes,Fiber optic,One year,No,Mailed check,57.65,3305.9,No
+C00150,Male,0,No,No,57,Yes,DSL,Month-to-month,No,Mailed check,18.0,1101.02,No
+C00151,Female,0,No,No,64,Yes,DSL,Month-to-month,Yes,Electronic check,70.19,4558.73,Yes
+C00152,Male,0,No,No,27,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),115.06,3122.22,No
+C00153,Female,0,Yes,No,23,Yes,DSL,Two year,No,Credit card (automatic),111.78,2535.58,No
+C00154,Female,0,Yes,Yes,67,Yes,Fiber optic,Month-to-month,Yes,Mailed check,65.23,4379.03,No
+C00155,Male,0,Yes,No,41,Yes,No,Month-to-month,No,Mailed check,80.8,3265.1,No
+C00156,Female,0,No,Yes,21,No,DSL,One year,Yes,Electronic check,18.0,362.29,No
+C00157,Male,1,No,Yes,20,Yes,DSL,Two year,No,Mailed check,62.8,1465.45,No
+C00158,Male,0,Yes,No,64,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),76.57,4915.06,No
+C00159,Male,0,No,Yes,3,Yes,DSL,Month-to-month,No,Credit card (automatic),100.81,338.45,No
+C00160,Male,0,Yes,No,4,Yes,No,Month-to-month,Yes,Electronic check,69.46,221.4,No
+C00161,Male,0,No,No,53,Yes,Fiber optic,One year,Yes,Electronic check,110.86,5957.19,No
+C00162,Female,0,No,No,0,Yes,DSL,Two year,Yes,Credit card (automatic),38.24,60.82,No
+C00163,Female,0,No,No,12,No,DSL,One year,Yes,Electronic check,93.57,1184.23,No
+C00164,Female,1,Yes,No,72,Yes,No,Month-to-month,Yes,Bank transfer (automatic),49.73,3597.75,No
+C00165,Male,0,Yes,No,31,Yes,DSL,One year,Yes,Credit card (automatic),30.22,1019.56,No
+C00166,Female,0,No,Yes,53,Yes,Fiber optic,Two year,No,Credit card (automatic),35.32,1973.69,No
+C00167,Female,0,No,Yes,35,Yes,DSL,Month-to-month,No,Bank transfer (automatic),97.95,3450.9,No
+C00168,Female,0,No,No,6,Yes,DSL,Two year,Yes,Mailed check,67.5,395.83,No
+C00169,Female,0,Yes,No,13,Yes,No,Month-to-month,Yes,Credit card (automatic),18.0,305.57,No
+C00170,Female,0,Yes,Yes,55,Yes,DSL,Month-to-month,No,Bank transfer (automatic),66.8,3601.67,No
+C00171,Female,0,Yes,No,6,Yes,DSL,One year,Yes,Credit card (automatic),81.1,429.16,No
+C00172,Male,0,No,No,43,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),84.93,3647.73,No
+C00173,Male,1,Yes,No,25,Yes,No,Two year,Yes,Credit card (automatic),18.0,310.69,No
+C00174,Male,0,Yes,No,27,Yes,DSL,Month-to-month,Yes,Credit card (automatic),119.14,3282.99,No
+C00175,Female,1,Yes,No,69,Yes,DSL,Month-to-month,Yes,Electronic check,97.11,6623.56,Yes
+C00176,Male,0,No,No,44,Yes,No,Month-to-month,Yes,Mailed check,28.62,1221.56,No
+C00177,Female,0,No,No,44,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),79.62,3486.22,No
+C00178,Male,0,No,Yes,25,Yes,No,Month-to-month,Yes,Electronic check,45.99,1152.89,No
+C00179,Male,1,Yes,No,27,Yes,Fiber optic,One year,No,Bank transfer (automatic),58.76,1559.03,No
+C00180,Male,0,Yes,Yes,50,Yes,Fiber optic,Month-to-month,Yes,Mailed check,95.07,4748.11,No
+C00181,Female,1,Yes,No,2,Yes,Fiber optic,Month-to-month,No,Electronic check,53.73,102.69,Yes
+C00182,Female,0,Yes,Yes,17,Yes,DSL,One year,Yes,Bank transfer (automatic),70.24,1158.32,No
+C00183,Male,0,No,Yes,43,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),57.79,2423.11,No
+C00184,Female,1,No,Yes,45,Yes,Fiber optic,One year,Yes,Credit card (automatic),59.05,2743.77,No
+C00185,Female,0,No,No,6,No,No,Month-to-month,Yes,Mailed check,78.14,300.49,Yes
+C00186,Female,0,Yes,No,57,Yes,Fiber optic,Month-to-month,No,Electronic check,88.48,5026.9,Yes
+C00187,Female,0,Yes,Yes,39,Yes,DSL,One year,Yes,Credit card (automatic),77.19,2972.9,Yes
+C00188,Female,0,No,No,17,Yes,Fiber optic,One year,No,Credit card (automatic),36.72,657.74,No
+C00189,Female,0,Yes,No,54,Yes,Fiber optic,Two year,Yes,Bank transfer (automatic),72.07,3775.44,No
+C00190,Male,0,Yes,No,72,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),98.53,7054.18,No
+C00191,Male,0,Yes,No,30,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),91.85,2747.31,No
+C00192,Male,0,Yes,No,20,Yes,Fiber optic,One year,Yes,Electronic check,33.15,748.61,No
+C00193,Female,0,No,Yes,21,Yes,DSL,One year,No,Electronic check,77.18,1647.35,No
+C00194,Male,0,No,Yes,43,Yes,Fiber optic,One year,Yes,Electronic check,96.16,4040.2,No
+C00195,Female,0,Yes,No,3,Yes,Fiber optic,One year,Yes,Credit card (automatic),119.09,318.27,No
+C00196,Female,0,No,Yes,35,Yes,No,One year,No,Electronic check,20.62,792.58,No
+C00197,Female,0,Yes,No,1,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),30.95,0.0,Yes
+C00198,Female,0,Yes,No,2,Yes,Fiber optic,One year,No,Mailed check,62.08,117.87,No
+C00199,Male,0,Yes,No,31,Yes,Fiber optic,Month-to-month,Yes,Electronic check,59.57,1845.94,No
+C00200,Female,0,No,No,54,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),105.42,5661.82,No
+C00201,Male,0,No,No,64,Yes,DSL,One year,Yes,Electronic check,18.0,1367.66,No
+C00202,Female,1,No,No,6,Yes,No,Month-to-month,No,Credit card (automatic),25.79,121.72,No
+C00203,Male,0,Yes,No,17,Yes,No,Month-to-month,No,Credit card (automatic),72.64,1270.86,No
+C00204,Female,0,Yes,Yes,30,Yes,Fiber optic,Two year,No,Credit card (automatic),87.18,,No
+C00205,Female,0,No,Yes,41,Yes,Fiber optic,One year,No,Electronic check,109.41,4528.03,No
+C00206,Male,0,Yes,No,72,No,DSL,Month-to-month,Yes,Credit card (automatic),30.96,2298.78,No
+C00207,Male,0,Yes,Yes,49,Yes,Fiber optic,Two year,No,Bank transfer (automatic),46.95,2253.51,Yes
+C00208,Female,0,No,No,39,Yes,Fiber optic,Month-to-month,No,Mailed check,120.0,4675.62,No
+C00209,Male,1,No,No,4,Yes,Fiber optic,One year,No,Bank transfer (automatic),89.53,286.5,No
+C00210,Female,0,Yes,No,5,Yes,DSL,Month-to-month,Yes,Mailed check,74.58,281.35,No
+C00211,Male,0,Yes,No,11,Yes,Fiber optic,Month-to-month,Yes,Mailed check,59.05,732.49,No
+C00212,Male,1,No,No,48,Yes,DSL,Month-to-month,Yes,Mailed check,74.52,3532.64,No
+C00213,Female,0,Yes,No,24,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),58.35,1207.31,No
+C00214,Male,0,Yes,Yes,17,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),116.67,2124.62,No
+C00215,Female,1,Yes,No,48,Yes,DSL,Month-to-month,No,Electronic check,120.0,5695.83,Yes
+C00216,Female,1,Yes,Yes,59,Yes,Fiber optic,One year,Yes,Electronic check,99.1,5827.19,No
+C00217,Female,0,No,No,32,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),71.13,2407.43,No
+C00218,Female,0,No,No,64,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),23.66,1502.9,No
+C00219,Male,0,No,No,53,Yes,DSL,Two year,Yes,Credit card (automatic),29.89,1571.1,No
+C00220,Female,0,Yes,No,52,Yes,Fiber optic,One year,No,Mailed check,120.0,6141.75,No
+C00221,Female,0,Yes,No,63,Yes,DSL,Two year,No,Mailed check,46.27,2784.22,No
+C00222,Male,0,No,Yes,13,Yes,Fiber optic,Month-to-month,Yes,Mailed check,77.73,997.18,No
+C00223,Female,0,Yes,No,55,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),103.38,5714.92,No
+C00224,Male,0,No,No,69,Yes,DSL,One year,No,Credit card (automatic),109.06,7549.58,No
+C00225,Female,0,No,No,72,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),82.01,5866.22,No
+C00226,Male,0,Yes,No,42,Yes,Fiber optic,Month-to-month,Yes,Mailed check,76.88,3230.58,No
+C00227,Male,0,No,No,55,Yes,Fiber optic,Two year,No,Credit card (automatic),88.79,4736.47,No
+C00228,Male,1,No,Yes,64,Yes,DSL,One year,No,Bank transfer (automatic),56.31,3640.65,No
+C00229,Female,0,Yes,Yes,62,Yes,DSL,One year,No,Mailed check,57.65,3587.21,No
+C00230,Female,0,No,Yes,65,Yes,Fiber optic,Month-to-month,No,Electronic check,97.3,6482.39,No
+C00231,Male,0,Yes,No,60,No,DSL,One year,No,Bank transfer (automatic),76.63,4598.4,No
+C00232,Female,0,No,No,27,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),120.0,3164.59,Yes
+C00233,Male,0,No,No,53,Yes,DSL,Two year,No,Credit card (automatic),82.97,4393.35,No
+C00234,Female,0,Yes,No,29,Yes,DSL,Month-to-month,No,Electronic check,100.78,2896.4,No
+C00235,Male,0,No,No,58,Yes,Fiber optic,Month-to-month,Yes,Electronic check,60.22,3527.54,No
+C00236,Male,0,Yes,No,59,Yes,DSL,Month-to-month,No,Credit card (automatic),85.13,5024.82,No
+C00237,Female,1,No,Yes,68,Yes,Fiber optic,One year,No,Bank transfer (automatic),,4586.44,No
+C00238,Female,0,No,No,42,Yes,DSL,Two year,Yes,Electronic check,81.89,3308.52,No
+C00239,Male,0,No,Yes,34,Yes,Fiber optic,Two year,Yes,Electronic check,104.21,,No
+C00240,Female,0,No,No,12,Yes,Fiber optic,One year,No,Mailed check,88.25,1169.65,No
+C00241,Male,0,Yes,No,46,Yes,Fiber optic,Two year,No,Bank transfer (automatic),120.0,5526.35,No
+C00242,Female,0,No,No,41,Yes,Fiber optic,One year,No,Electronic check,120.0,4985.06,No
+C00243,Male,0,Yes,No,37,No,Fiber optic,Month-to-month,Yes,Mailed check,,4388.93,Yes
+C00244,Male,0,No,Yes,49,Yes,Fiber optic,One year,No,Bank transfer (automatic),106.11,5220.73,No
+C00245,Female,1,Yes,No,62,Yes,DSL,Month-to-month,No,Credit card (automatic),116.08,7131.8,No
+C00246,Male,0,No,No,10,Yes,Fiber optic,Month-to-month,No,Mailed check,51.08,526.42,Yes
+C00247,Female,0,Yes,No,31,Yes,DSL,Month-to-month,No,Mailed check,106.26,3390.63,No
+C00248,Male,0,No,No,52,Yes,Fiber optic,Month-to-month,Yes,Mailed check,62.22,3277.83,No
+C00249,Female,1,Yes,No,59,Yes,DSL,Two year,No,Electronic check,57.89,3475.37,No
+C00250,Female,0,No,No,56,Yes,No,Two year,Yes,Electronic check,51.03,2820.68,No
+C00251,Female,0,Yes,No,58,No,Fiber optic,Month-to-month,Yes,Credit card (automatic),117.83,6817.95,No
+C00252,Female,1,Yes,No,62,Yes,Fiber optic,One year,Yes,Electronic check,58.16,3596.42,No
+C00253,Female,1,Yes,No,70,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),74.19,5189.19,No
+C00254,Male,0,Yes,No,44,Yes,DSL,Month-to-month,No,Electronic check,74.44,3368.8,No
+C00255,Female,0,No,No,18,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),67.34,1024.35,No
+C00256,Male,0,Yes,No,41,Yes,No,Month-to-month,Yes,Credit card (automatic),58.35,2394.79,No
+C00257,Female,1,Yes,No,51,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),120.0,6113.64,No
+C00258,Female,0,Yes,Yes,7,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),82.48,467.64,No
+C00259,Male,0,Yes,Yes,55,Yes,Fiber optic,Month-to-month,No,Mailed check,68.62,3827.84,No
+C00260,Male,0,No,No,39,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),54.59,2071.05,No
+C00261,Female,0,No,No,68,Yes,DSL,Two year,Yes,Bank transfer (automatic),63.87,4314.6,No
+C00262,Female,0,Yes,No,15,Yes,Fiber optic,Month-to-month,Yes,Mailed check,63.49,1100.25,Yes
+C00263,Male,0,No,Yes,66,No,DSL,Month-to-month,No,Electronic check,83.69,5604.34,No
+C00264,Male,0,No,No,32,Yes,DSL,Month-to-month,No,Credit card (automatic),83.3,2711.56,No
+C00265,Male,1,No,No,41,Yes,Fiber optic,Month-to-month,Yes,Electronic check,,3122.68,Yes
+C00266,Female,1,No,No,48,Yes,DSL,Month-to-month,No,Credit card (automatic),120.0,5746.83,No
+C00267,Female,0,No,Yes,42,Yes,No,Month-to-month,Yes,Credit card (automatic),18.61,941.57,Yes
+C00268,Male,0,Yes,No,65,No,Fiber optic,One year,Yes,Electronic check,84.01,5524.82,No
+C00269,Male,0,No,No,12,Yes,Fiber optic,One year,No,Bank transfer (automatic),102.98,1175.8,No
+C00270,Female,0,Yes,No,53,No,Fiber optic,One year,Yes,Bank transfer (automatic),109.3,5680.89,No
+C00271,Female,0,Yes,No,71,Yes,No,One year,Yes,Electronic check,68.94,4940.09,No
+C00272,Female,1,No,No,16,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),97.71,1558.89,No
+C00273,Male,0,Yes,No,18,Yes,Fiber optic,Month-to-month,Yes,Electronic check,113.27,1924.54,No
+C00274,Female,0,No,No,34,Yes,Fiber optic,Month-to-month,No,Electronic check,70.37,2426.87,No
+C00275,Female,1,No,No,52,Yes,No,Month-to-month,Yes,Credit card (automatic),59.95,3095.88,No
+C00276,Female,0,No,No,70,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),94.62,6665.85,No
+C00277,Male,0,Yes,No,58,Yes,Fiber optic,Month-to-month,Yes,Electronic check,120.0,6995.34,No
+C00278,Female,0,Yes,No,57,Yes,Fiber optic,One year,Yes,Electronic check,45.29,2532.87,No
+C00279,Female,0,Yes,No,32,No,Fiber optic,Month-to-month,No,Mailed check,64.32,2108.87,No
+C00280,Female,0,No,No,47,Yes,No,Month-to-month,No,Electronic check,57.58,2666.43,Yes
+C00281,Female,0,Yes,No,15,Yes,Fiber optic,One year,Yes,Electronic check,20.72,276.17,No
+C00282,Male,1,No,Yes,33,Yes,DSL,Month-to-month,No,Bank transfer (automatic),84.3,2739.32,Yes
+C00283,Female,0,Yes,No,13,Yes,Fiber optic,Two year,Yes,Electronic check,113.5,1565.98,Yes
+C00284,Female,0,Yes,Yes,1,Yes,Fiber optic,Two year,Yes,Mailed check,72.59,50.14,Yes
+C00285,Male,0,Yes,No,62,Yes,DSL,Two year,No,Mailed check,61.25,3907.3,No
+C00286,Female,0,Yes,Yes,58,Yes,DSL,Month-to-month,Yes,Credit card (automatic),45.15,2761.38,No
+C00287,Male,0,Yes,No,37,Yes,DSL,Month-to-month,No,Credit card (automatic),58.96,2122.42,No
+C00288,Male,0,Yes,Yes,1,Yes,Fiber optic,One year,No,Credit card (automatic),74.69,0.0,No
+C00289,Female,0,No,No,6,Yes,No,One year,No,Mailed check,19.93,203.14,No
+C00290,Male,0,No,No,8,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),68.56,521.12,Yes
+C00291,Female,1,No,No,52,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),65.22,3322.15,No
+C00292,Male,0,Yes,No,14,No,Fiber optic,Month-to-month,No,Credit card (automatic),79.92,1071.78,No
+C00293,Female,0,Yes,No,18,Yes,No,Month-to-month,No,Bank transfer (automatic),83.85,1476.11,Yes
+C00294,Male,0,No,No,62,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),77.15,4887.08,No
+C00295,Male,1,No,Yes,63,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),80.6,5090.59,No
+C00296,Male,0,No,No,55,Yes,DSL,Two year,No,Credit card (automatic),57.58,3269.59,No
+C00297,Female,0,Yes,Yes,22,Yes,No,Month-to-month,Yes,Bank transfer (automatic),22.26,529.26,No
+C00298,Female,0,Yes,No,42,Yes,No,One year,Yes,Bank transfer (automatic),18.0,731.26,No
+C00299,Female,0,No,No,14,Yes,DSL,Two year,No,Bank transfer (automatic),32.72,426.85,No
+C00300,Female,0,No,No,62,Yes,Fiber optic,Month-to-month,No,Mailed check,56.83,3568.39,No
+C00301,Male,0,No,No,6,Yes,DSL,Month-to-month,No,Bank transfer (automatic),76.59,525.17,No
+C00302,Female,0,No,No,54,Yes,DSL,One year,No,Mailed check,98.9,5420.34,No
+C00303,Male,0,Yes,No,37,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),42.33,1545.29,No
+C00304,Male,1,No,No,55,Yes,Fiber optic,Month-to-month,Yes,Mailed check,73.27,4043.87,Yes
+C00305,Female,0,No,No,32,Yes,Fiber optic,Two year,No,Credit card (automatic),52.83,1737.28,No
+C00306,Female,0,No,No,11,Yes,No,One year,Yes,Bank transfer (automatic),30.39,303.57,No
+C00307,Male,0,No,Yes,54,Yes,Fiber optic,Two year,Yes,Bank transfer (automatic),113.89,6059.26,No
+C00308,Female,0,Yes,Yes,46,Yes,DSL,Two year,No,Electronic check,60.83,2733.68,No
+C00309,Female,0,No,No,33,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),85.81,2812.45,No
+C00310,Male,0,Yes,No,27,Yes,Fiber optic,One year,No,Credit card (automatic),120.0,3292.98,No
+C00311,Male,1,No,Yes,25,Yes,Fiber optic,One year,No,Electronic check,98.45,2561.97,No
+C00312,Female,1,Yes,Yes,35,Yes,No,One year,Yes,Mailed check,18.0,521.52,No
+C00313,Female,1,No,Yes,19,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),90.97,1680.64,No
+C00314,Female,1,No,No,20,Yes,DSL,One year,Yes,Credit card (automatic),51.31,997.57,No
+C00315,Male,1,Yes,Yes,20,Yes,DSL,Two year,Yes,Bank transfer (automatic),82.51,1713.78,No
+C00316,Male,0,Yes,No,0,Yes,Fiber optic,Month-to-month,Yes,Mailed check,99.88,0.0,No
+C00317,Male,0,No,No,67,Yes,No,One year,Yes,Mailed check,18.0,1171.62,No
+C00318,Male,0,Yes,Yes,17,Yes,DSL,Month-to-month,Yes,Credit card (automatic),76.38,1185.5,No
+C00319,Male,0,No,No,12,Yes,DSL,One year,No,Credit card (automatic),69.06,,No
+C00320,Female,0,No,No,11,Yes,Fiber optic,One year,No,Credit card (automatic),100.62,1093.91,No
+C00321,Female,1,No,No,72,Yes,DSL,One year,Yes,Mailed check,92.78,6627.84,No
+C00322,Male,0,Yes,No,34,Yes,DSL,Month-to-month,Yes,Mailed check,83.94,2833.2,No
+C00323,Male,0,Yes,No,23,Yes,No,Month-to-month,Yes,Electronic check,29.42,766.82,No
+C00324,Male,0,No,Yes,29,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),110.33,3119.18,No
+C00325,Female,0,No,No,6,Yes,No,Month-to-month,No,Credit card (automatic),18.0,40.67,No
+C00326,Female,0,No,No,22,Yes,Fiber optic,Month-to-month,No,Electronic check,53.99,1287.96,No
+C00327,Female,1,Yes,Yes,18,Yes,DSL,Two year,No,Electronic check,18.0,330.06,Yes
+C00328,Female,0,No,No,58,Yes,No,Month-to-month,Yes,Bank transfer (automatic),35.25,2098.08,No
+C00329,Male,0,No,No,4,Yes,DSL,Two year,Yes,Mailed check,51.46,237.98,No
+C00330,Male,0,No,Yes,31,Yes,DSL,Month-to-month,Yes,Mailed check,81.94,2537.31,No
+C00331,Female,0,Yes,Yes,57,Yes,No,One year,No,Mailed check,18.0,998.14,No
+C00332,Female,0,No,No,60,Yes,Fiber optic,One year,No,Bank transfer (automatic),70.82,4315.72,No
+C00333,Male,0,No,No,37,Yes,No,One year,No,Credit card (automatic),48.76,1897.11,No
+C00334,Female,0,Yes,Yes,16,Yes,DSL,One year,No,Credit card (automatic),46.25,826.74,No
+C00335,Male,0,No,No,24,Yes,No,One year,No,Mailed check,47.23,1038.68,No
+C00336,Male,1,No,Yes,16,Yes,Fiber optic,Two year,No,Credit card (automatic),73.07,1273.51,No
+C00337,Female,0,Yes,No,48,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),86.18,4108.01,No
+C00338,Female,1,No,No,21,Yes,No,Month-to-month,Yes,Electronic check,51.88,1029.08,Yes
+C00339,Male,0,No,No,46,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),110.82,5084.17,No
+C00340,Male,0,No,Yes,47,Yes,Fiber optic,One year,Yes,Mailed check,89.31,4264.06,No
+C00341,Female,1,Yes,No,68,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),66.65,4575.44,No
+C00342,Male,0,No,Yes,27,No,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),75.55,2019.42,No
+C00343,Male,0,No,No,70,Yes,No,One year,Yes,Credit card (automatic),52.92,3771.41,No
+C00344,Male,0,Yes,No,29,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),61.47,1793.82,No
+C00345,Female,0,No,No,49,Yes,DSL,One year,No,Credit card (automatic),67.55,3264.11,No
+C00346,Male,0,Yes,Yes,48,No,DSL,One year,No,Bank transfer (automatic),62.35,2936.16,No
+C00347,Male,1,Yes,Yes,59,Yes,No,One year,Yes,Mailed check,34.42,2063.6,No
+C00348,Female,1,No,No,34,Yes,No,One year,Yes,Mailed check,18.0,605.4,No
+C00349,Female,0,Yes,Yes,57,Yes,No,Two year,No,Credit card (automatic),18.0,915.96,No
+C00350,Male,0,Yes,Yes,25,Yes,DSL,One year,No,Electronic check,85.02,2193.27,No
+C00351,Female,0,Yes,No,35,Yes,Fiber optic,Two year,No,Bank transfer (automatic),111.1,3850.08,No
+C00352,Female,0,No,No,36,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),42.2,1646.57,No
+C00353,Female,0,Yes,Yes,51,Yes,Fiber optic,One year,No,Electronic check,96.22,4794.98,No
+C00354,Male,1,No,No,45,Yes,DSL,One year,No,Bank transfer (automatic),99.08,4444.14,No
+C00355,Male,1,No,No,5,Yes,Fiber optic,Month-to-month,No,Mailed check,101.9,453.5,No
+C00356,Female,0,No,No,59,Yes,DSL,Month-to-month,Yes,Mailed check,61.58,3555.19,No
+C00357,Male,0,No,No,55,Yes,Fiber optic,One year,No,Bank transfer (automatic),63.41,3448.61,No
+C00358,Female,0,Yes,No,7,Yes,DSL,Month-to-month,Yes,Electronic check,74.02,659.79,Yes
+C00359,Male,0,Yes,No,70,Yes,DSL,Two year,Yes,Electronic check,78.19,5484.77,No
+C00360,Male,0,No,No,48,No,DSL,Month-to-month,No,Mailed check,74.4,3507.86,Yes
+C00361,Male,0,No,No,6,Yes,No,Month-to-month,Yes,Bank transfer (automatic),32.5,48.71,Yes
+C00362,Female,0,No,Yes,35,Yes,Fiber optic,One year,Yes,Electronic check,59.93,1959.84,No
+C00363,Male,0,Yes,No,61,Yes,No,Month-to-month,No,Mailed check,47.57,2858.85,No
+C00364,Female,1,Yes,Yes,20,Yes,Fiber optic,Month-to-month,Yes,Mailed check,98.77,1924.7,No
+C00365,Male,0,No,No,68,Yes,Fiber optic,One year,No,Bank transfer (automatic),92.02,6239.44,No
+C00366,Female,1,No,No,30,Yes,Fiber optic,Month-to-month,Yes,Mailed check,89.77,2511.33,No
+C00367,Female,0,Yes,No,16,Yes,Fiber optic,Month-to-month,No,Electronic check,120.0,1912.67,No
+C00368,Female,0,No,No,26,Yes,Fiber optic,One year,No,Bank transfer (automatic),71.39,1938.36,No
+C00369,Male,0,No,No,38,Yes,Fiber optic,One year,No,Credit card (automatic),119.04,4653.35,No
+C00370,Female,0,Yes,Yes,50,Yes,Fiber optic,One year,No,Bank transfer (automatic),68.65,3280.94,No
+C00371,Male,0,No,No,67,Yes,No,Month-to-month,Yes,Mailed check,64.72,4272.13,No
+C00372,Female,0,Yes,No,14,Yes,DSL,Month-to-month,No,Mailed check,102.83,1371.28,No
+C00373,Female,1,Yes,Yes,70,Yes,Fiber optic,Two year,No,Electronic check,79.67,5588.56,No
+C00374,Male,0,Yes,No,38,Yes,DSL,One year,No,Electronic check,113.52,4216.18,No
+C00375,Female,0,No,No,9,Yes,DSL,Month-to-month,No,Mailed check,83.73,888.15,No
+C00376,Male,0,No,No,67,Yes,Fiber optic,Two year,No,Bank transfer (automatic),65.07,4363.17,No
+C00377,Male,0,No,No,25,Yes,Fiber optic,Month-to-month,No,Mailed check,77.65,1931.4,No
+C00378,Female,0,No,Yes,45,Yes,Fiber optic,One year,Yes,Credit card (automatic),115.32,5316.82,No
+C00379,Female,0,Yes,Yes,50,Yes,DSL,One year,No,Bank transfer (automatic),95.08,4752.72,No
+C00380,Female,1,Yes,Yes,0,Yes,No,Two year,Yes,Electronic check,18.0,32.02,No
+C00381,Male,0,Yes,Yes,16,Yes,No,Two year,No,Bank transfer (automatic),33.52,476.26,No
+C00382,Male,0,No,No,50,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),92.09,4494.86,No
+C00383,Female,0,No,No,23,No,No,One year,No,Electronic check,24.31,510.3,No
+C00384,Female,0,No,Yes,0,Yes,DSL,Month-to-month,Yes,Mailed check,120.0,174.96,No
+C00385,Female,1,Yes,No,1,Yes,Fiber optic,One year,Yes,Credit card (automatic),92.84,143.48,Yes
+C00386,Female,0,Yes,No,60,Yes,No,One year,Yes,Mailed check,35.45,2148.96,No
+C00387,Male,0,Yes,No,11,No,Fiber optic,Month-to-month,No,Mailed check,116.77,1206.36,No
+C00388,Male,0,Yes,No,7,Yes,Fiber optic,Month-to-month,No,Electronic check,77.87,617.99,Yes
+C00389,Female,0,Yes,No,41,Yes,Fiber optic,Month-to-month,Yes,Electronic check,112.19,4491.17,Yes
+C00390,Male,0,No,No,8,Yes,Fiber optic,Month-to-month,Yes,Mailed check,45.31,237.12,Yes
+C00391,Female,0,No,Yes,47,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),75.66,3511.31,No
+C00392,Female,0,Yes,No,39,Yes,DSL,Two year,Yes,Credit card (automatic),98.23,3987.33,No
+C00393,Male,0,Yes,No,47,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),111.25,5380.58,No
+C00394,Male,1,No,No,35,Yes,Fiber optic,One year,Yes,Credit card (automatic),67.67,2332.35,No
+C00395,Male,0,Yes,No,56,No,Fiber optic,Two year,Yes,Bank transfer (automatic),64.75,3572.06,No
+C00396,Female,0,Yes,No,47,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),101.19,4624.7,No
+C00397,Female,0,No,No,30,Yes,No,Month-to-month,Yes,Mailed check,21.42,648.84,No
+C00398,Female,1,No,No,1,Yes,Fiber optic,Two year,No,Electronic check,80.29,93.25,No
+C00399,Female,0,No,No,19,Yes,Fiber optic,One year,No,Mailed check,108.91,2132.45,No
+C00400,Male,0,Yes,No,9,Yes,Fiber optic,One year,No,Credit card (automatic),73.4,733.46,No
+C00401,Male,0,No,No,1,No,Fiber optic,Two year,No,Bank transfer (automatic),37.86,22.07,Yes
+C00402,Female,0,Yes,Yes,19,No,Fiber optic,One year,Yes,Credit card (automatic),54.47,1079.41,No
+C00403,Male,0,Yes,No,15,Yes,Fiber optic,Month-to-month,No,Electronic check,87.25,1252.7,No
+C00404,Female,0,No,Yes,5,Yes,Fiber optic,Two year,No,Electronic check,40.41,245.01,No
+C00405,Male,0,No,Yes,22,Yes,Fiber optic,Month-to-month,Yes,Mailed check,79.57,1709.96,No
+C00406,Female,1,Yes,No,36,Yes,Fiber optic,Two year,Yes,Mailed check,52.2,1915.96,No
+C00407,Female,0,No,No,13,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),120.0,1590.28,No
+C00408,Male,0,Yes,Yes,19,Yes,DSL,Month-to-month,No,Mailed check,120.0,2285.5,Yes
+C00409,Female,0,Yes,Yes,1,No,Fiber optic,Month-to-month,No,Bank transfer (automatic),60.55,124.11,Yes
+C00410,Female,0,Yes,Yes,3,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),93.42,154.63,Yes
+C00411,Female,0,No,No,11,Yes,DSL,Two year,No,Mailed check,47.99,442.7,No
+C00412,Female,0,No,No,33,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),79.27,2594.31,No
+C00413,Female,1,Yes,Yes,48,Yes,Fiber optic,One year,No,Electronic check,,5644.54,No
+C00414,Female,0,Yes,Yes,57,Yes,Fiber optic,Month-to-month,Yes,Electronic check,75.33,4261.26,No
+C00415,Male,0,Yes,No,45,Yes,Fiber optic,Two year,No,Bank transfer (automatic),79.85,3563.28,No
+C00416,Male,0,Yes,Yes,45,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),48.44,2284.57,No
+C00417,Female,1,Yes,No,68,Yes,DSL,Month-to-month,No,Mailed check,100.65,6855.6,No
+C00418,Female,0,Yes,No,18,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),18.0,406.35,No
+C00419,Male,0,No,No,58,Yes,Fiber optic,One year,No,Electronic check,75.93,,No
+C00420,Male,1,Yes,Yes,68,Yes,Fiber optic,Two year,Yes,Mailed check,85.85,5794.95,No
+C00421,Male,0,Yes,No,41,No,Fiber optic,Two year,No,Electronic check,70.47,2899.97,No
+C00422,Male,1,No,Yes,61,Yes,Fiber optic,Month-to-month,No,Electronic check,108.59,,No
+C00423,Male,0,Yes,No,10,Yes,DSL,Month-to-month,No,Bank transfer (automatic),102.05,1115.97,No
+C00424,Female,0,Yes,No,64,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),51.7,3298.22,No
+C00425,Female,0,Yes,No,41,Yes,DSL,Month-to-month,No,Bank transfer (automatic),120.0,4788.2,No
+C00426,Male,1,Yes,No,16,Yes,Fiber optic,One year,Yes,Credit card (automatic),51.42,685.3,No
+C00427,Male,0,Yes,Yes,4,Yes,DSL,Month-to-month,Yes,Electronic check,104.22,390.77,Yes
+C00428,Female,0,No,No,52,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),90.75,4531.97,No
+C00429,Male,0,Yes,No,31,Yes,Fiber optic,Two year,Yes,Electronic check,74.41,2450.32,No
+C00430,Female,0,No,Yes,22,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),76.77,1736.69,No
+C00431,Male,0,No,No,28,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),71.16,1941.63,Yes
+C00432,Male,0,Yes,No,72,Yes,DSL,Month-to-month,No,Credit card (automatic),77.21,5470.35,No
+C00433,Female,1,Yes,No,31,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),64.0,2066.25,No
+C00434,Female,0,Yes,No,5,Yes,Fiber optic,Month-to-month,Yes,Mailed check,81.15,316.66,Yes
+C00435,Female,0,Yes,No,20,Yes,DSL,One year,No,Bank transfer (automatic),52.73,973.14,No
+C00436,Male,0,No,No,10,Yes,No,Month-to-month,Yes,Credit card (automatic),18.0,118.72,Yes
+C00437,Male,0,No,Yes,50,Yes,Fiber optic,One year,Yes,Electronic check,66.57,3337.63,No
+C00438,Female,0,Yes,No,58,Yes,Fiber optic,Two year,No,Credit card (automatic),58.25,3428.16,No
+C00439,Female,0,Yes,Yes,61,Yes,DSL,Two year,No,Bank transfer (automatic),61.5,3846.91,No
+C00440,Male,0,Yes,No,46,Yes,Fiber optic,One year,No,Electronic check,97.81,4582.86,No
+C00441,Female,0,No,No,56,Yes,DSL,Month-to-month,Yes,Credit card (automatic),75.02,4201.18,No
+C00442,Female,0,No,No,30,Yes,DSL,Month-to-month,No,Electronic check,120.0,3681.64,No
+C00443,Female,0,Yes,Yes,45,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),31.74,1374.62,No
+C00444,Male,0,Yes,Yes,7,Yes,Fiber optic,Two year,Yes,Electronic check,98.73,545.44,No
+C00445,Male,0,Yes,No,39,No,No,Two year,No,Electronic check,37.16,1395.55,No
+C00446,Female,0,Yes,Yes,40,No,No,Month-to-month,Yes,Bank transfer (automatic),57.39,2231.1,No
+C00447,Male,0,Yes,Yes,2,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),89.91,129.26,Yes
+C00448,Male,1,Yes,No,40,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),67.88,2638.45,No
+C00449,Female,0,Yes,No,52,Yes,Fiber optic,Month-to-month,Yes,Mailed check,91.32,4711.75,No
+C00450,Male,0,Yes,No,26,Yes,No,Two year,No,Credit card (automatic),18.4,528.0,No
+C00451,Male,0,Yes,No,39,Yes,No,Month-to-month,Yes,Electronic check,52.34,2178.48,No
+C00452,Female,0,No,No,20,Yes,DSL,Month-to-month,No,Credit card (automatic),25.03,362.57,No
+C00453,Female,0,No,No,19,Yes,DSL,Month-to-month,Yes,Mailed check,91.42,1633.96,No
+C00454,Male,0,Yes,No,9,Yes,DSL,Month-to-month,No,Bank transfer (automatic),71.42,579.46,No
+C00455,Male,0,Yes,No,23,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),74.82,1782.12,Yes
+C00456,Female,1,No,No,58,Yes,Fiber optic,Two year,Yes,Mailed check,81.19,4692.62,No
+C00457,Male,0,No,No,68,Yes,Fiber optic,Month-to-month,No,Mailed check,83.02,5587.43,No
+C00458,Male,0,Yes,No,46,Yes,Fiber optic,One year,No,Credit card (automatic),119.43,5551.12,No
+C00459,Female,0,No,No,45,Yes,DSL,Month-to-month,No,Credit card (automatic),120.0,5476.51,No
+C00460,Male,1,Yes,No,44,Yes,Fiber optic,Month-to-month,Yes,Electronic check,117.5,5168.5,Yes
+C00461,Female,0,Yes,No,34,No,DSL,Month-to-month,No,Bank transfer (automatic),57.87,1902.28,No
+C00462,Male,0,No,No,30,Yes,Fiber optic,Month-to-month,No,Mailed check,102.74,3103.82,Yes
+C00463,Female,0,No,Yes,45,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),103.83,4653.69,No
+C00464,Female,0,No,No,57,Yes,Fiber optic,Month-to-month,Yes,Mailed check,63.87,3621.31,No
+C00465,Male,1,Yes,Yes,30,Yes,DSL,Two year,No,Electronic check,40.48,1173.41,No
+C00466,Female,0,No,No,41,Yes,Fiber optic,One year,No,Credit card (automatic),85.42,3576.22,Yes
+C00467,Male,0,Yes,No,34,Yes,Fiber optic,Two year,Yes,Bank transfer (automatic),107.19,3664.45,No
+C00468,Female,0,No,No,20,Yes,DSL,Month-to-month,Yes,Mailed check,31.7,716.86,No
+C00469,Male,0,Yes,Yes,21,Yes,DSL,One year,Yes,Electronic check,53.98,1240.49,No
+C00470,Male,1,Yes,No,5,Yes,Fiber optic,One year,No,Electronic check,101.32,543.32,Yes
+C00471,Male,0,No,No,32,Yes,DSL,Month-to-month,No,Mailed check,73.04,2296.76,No
+C00472,Female,0,No,Yes,52,Yes,DSL,Month-to-month,No,Bank transfer (automatic),107.41,5668.55,No
+C00473,Female,1,No,Yes,50,Yes,DSL,Month-to-month,Yes,Mailed check,36.72,1873.25,No
+C00474,Male,1,Yes,Yes,71,Yes,DSL,One year,Yes,Bank transfer (automatic),120.0,8728.27,No
+C00475,Male,0,Yes,Yes,2,Yes,Fiber optic,Month-to-month,Yes,Mailed check,48.55,121.91,Yes
+C00476,Male,0,No,Yes,55,Yes,Fiber optic,Month-to-month,No,Electronic check,36.27,2050.67,No
+C00477,Female,0,No,No,58,Yes,DSL,Two year,Yes,Bank transfer (automatic),70.53,4113.97,No
+C00478,Male,0,Yes,No,31,Yes,Fiber optic,Month-to-month,Yes,Electronic check,58.64,1809.91,Yes
+C00479,Female,0,No,Yes,20,Yes,DSL,Two year,No,Electronic check,71.03,1399.9,No
+C00480,Female,0,No,Yes,26,No,DSL,Two year,No,Electronic check,70.16,1847.7,No
+C00481,Male,1,Yes,Yes,49,Yes,DSL,Two year,Yes,Mailed check,67.11,3330.08,No
+C00482,Female,1,No,No,62,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),65.94,4180.63,No
+C00483,Male,1,No,No,46,Yes,No,Month-to-month,Yes,Credit card (automatic),47.82,2224.43,No
+C00484,Female,1,No,No,37,No,Fiber optic,One year,No,Electronic check,79.07,2888.56,Yes
+C00485,Female,0,No,Yes,47,Yes,DSL,One year,No,Electronic check,99.59,4654.58,Yes
+C00486,Female,0,Yes,Yes,5,Yes,DSL,One year,No,Electronic check,67.49,231.62,No
+C00487,Male,0,No,No,44,Yes,DSL,Month-to-month,Yes,Mailed check,47.88,2239.62,No
+C00488,Male,0,No,Yes,3,Yes,Fiber optic,Month-to-month,Yes,Electronic check,44.81,91.14,Yes
+C00489,Male,0,No,Yes,70,Yes,DSL,Month-to-month,No,Mailed check,67.7,4816.4,No
+C00490,Male,0,No,Yes,64,Yes,No,Month-to-month,No,Credit card (automatic),18.0,1174.12,No
+C00491,Male,0,Yes,No,37,Yes,Fiber optic,One year,Yes,Mailed check,53.25,1994.55,No
+C00492,Male,0,Yes,No,27,Yes,Fiber optic,Two year,No,Bank transfer (automatic),100.19,2695.73,No
+C00493,Male,0,Yes,No,53,Yes,Fiber optic,One year,No,Bank transfer (automatic),42.56,2192.66,No
+C00494,Female,0,No,No,46,Yes,DSL,One year,Yes,Electronic check,107.3,4858.32,No
+C00495,Female,0,No,Yes,51,Yes,Fiber optic,Month-to-month,No,Electronic check,90.99,4778.77,No
+C00496,Female,0,No,No,37,Yes,DSL,Month-to-month,Yes,Mailed check,70.9,2632.42,No
+C00497,Female,0,Yes,Yes,17,Yes,Fiber optic,Month-to-month,No,Mailed check,61.13,1129.23,No
+C00498,Male,1,No,No,5,Yes,Fiber optic,Month-to-month,Yes,Electronic check,106.11,641.34,No
+C00499,Female,0,Yes,No,20,Yes,DSL,Month-to-month,No,Bank transfer (automatic),,1405.73,No
+C00500,Female,0,Yes,No,38,No,Fiber optic,Month-to-month,No,Mailed check,69.85,2688.18,No
+C00501,Male,0,No,No,30,Yes,DSL,Month-to-month,Yes,Mailed check,77.0,2313.6,Yes
+C00502,Male,0,Yes,Yes,36,Yes,DSL,One year,Yes,Bank transfer (automatic),29.93,984.9,No
+C00503,Male,0,Yes,No,20,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),46.12,907.56,No
+C00504,Female,0,Yes,No,68,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),59.0,4059.0,No
+C00505,Female,0,Yes,No,26,Yes,No,Month-to-month,No,Credit card (automatic),45.74,1149.32,No
+C00506,Male,0,Yes,No,61,Yes,Fiber optic,One year,No,Mailed check,86.92,5276.13,No
+C00507,Female,0,No,Yes,28,Yes,Fiber optic,One year,No,Electronic check,113.22,3156.29,No
+C00508,Female,1,No,No,32,Yes,DSL,Month-to-month,No,Electronic check,49.0,1736.92,No
+C00509,Female,0,Yes,No,44,Yes,DSL,Month-to-month,No,Mailed check,86.37,3653.56,No
+C00510,Male,0,Yes,No,19,Yes,No,Two year,Yes,Mailed check,34.15,688.98,No
+C00511,Male,0,Yes,Yes,16,Yes,DSL,One year,No,Electronic check,48.42,754.45,No
+C00512,Male,0,Yes,No,27,Yes,Fiber optic,One year,Yes,Electronic check,96.63,2557.76,No
+C00513,Male,1,No,No,58,No,DSL,Month-to-month,No,Electronic check,70.35,4058.07,No
+C00514,Male,1,Yes,No,10,Yes,DSL,Two year,Yes,Bank transfer (automatic),56.27,616.09,No
+C00515,Female,0,Yes,Yes,31,Yes,Fiber optic,Two year,Yes,Mailed check,88.05,2787.51,No
+C00516,Male,0,Yes,Yes,49,Yes,Fiber optic,Month-to-month,No,Electronic check,83.76,4119.12,No
+C00517,Female,0,Yes,No,51,Yes,Fiber optic,One year,No,Bank transfer (automatic),83.16,4328.58,No
+C00518,Female,0,Yes,Yes,31,Yes,No,Month-to-month,No,Credit card (automatic),26.69,928.9,No
+C00519,Male,1,Yes,No,5,Yes,DSL,One year,No,Mailed check,39.38,262.21,No
+C00520,Female,0,No,No,1,Yes,Fiber optic,Month-to-month,Yes,Mailed check,88.87,45.17,Yes
+C00521,Female,0,No,Yes,34,Yes,DSL,Month-to-month,No,Mailed check,51.93,1805.18,No
+C00522,Female,0,No,Yes,59,Yes,Fiber optic,Two year,Yes,Mailed check,61.49,3667.85,No
+C00523,Male,0,Yes,No,2,Yes,DSL,Two year,Yes,Mailed check,65.98,66.71,No
+C00524,Female,0,No,Yes,64,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),105.35,6616.84,No
+C00525,Female,0,No,No,49,Yes,DSL,Two year,No,Credit card (automatic),76.64,3593.54,No
+C00526,Male,0,Yes,No,0,Yes,Fiber optic,Month-to-month,No,Mailed check,73.72,5.59,No
+C00527,Female,0,Yes,No,25,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),72.72,1841.84,Yes
+C00528,Male,0,No,No,16,Yes,No,Two year,Yes,Credit card (automatic),52.9,751.86,No
+C00529,Male,1,Yes,No,69,Yes,DSL,Month-to-month,No,Electronic check,18.0,1325.68,No
+C00530,Male,1,Yes,No,40,Yes,No,Month-to-month,Yes,Mailed check,,2289.38,No
+C00531,Female,0,No,Yes,23,No,DSL,One year,Yes,Bank transfer (automatic),25.15,686.41,No
+C00532,Female,0,No,No,20,Yes,DSL,Month-to-month,Yes,Mailed check,36.61,761.84,No
+C00533,Female,0,No,No,41,Yes,DSL,Month-to-month,Yes,Mailed check,59.14,2339.43,No
+C00534,Male,1,No,No,0,No,DSL,Month-to-month,Yes,Mailed check,120.0,36.66,No
+C00535,Female,0,No,No,18,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),120.0,2213.61,No
+C00536,Female,0,No,No,12,Yes,DSL,Month-to-month,No,Mailed check,89.66,1032.11,Yes
+C00537,Female,0,Yes,Yes,45,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),95.91,4200.58,No
+C00538,Male,0,No,Yes,48,Yes,Fiber optic,One year,Yes,Electronic check,40.44,1949.14,No
+C00539,Female,0,No,Yes,34,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),90.92,3011.21,No
+C00540,Male,0,No,No,10,Yes,Fiber optic,Month-to-month,Yes,Electronic check,73.27,822.37,Yes
+C00541,Female,0,No,Yes,27,Yes,Fiber optic,One year,Yes,Electronic check,66.58,1765.09,No
+C00542,Female,0,Yes,No,61,Yes,DSL,One year,Yes,Electronic check,75.87,4766.04,No
+C00543,Female,0,Yes,Yes,14,Yes,Fiber optic,Month-to-month,No,Mailed check,75.22,883.15,Yes
+C00544,Male,0,Yes,Yes,11,Yes,DSL,Two year,No,Bank transfer (automatic),93.73,1041.81,No
+C00545,Female,0,Yes,No,8,Yes,DSL,One year,Yes,Credit card (automatic),23.6,303.15,No
+C00546,Female,0,Yes,No,59,Yes,DSL,Month-to-month,Yes,Mailed check,73.88,4287.7,No
+C00547,Male,0,No,No,8,Yes,Fiber optic,One year,Yes,Electronic check,65.02,507.42,No
+C00548,Male,0,No,No,42,Yes,Fiber optic,One year,No,Mailed check,76.76,3191.68,No
+C00549,Male,1,Yes,No,72,Yes,Fiber optic,One year,No,Electronic check,94.62,6757.94,No
+C00550,Male,0,Yes,Yes,46,Yes,DSL,One year,Yes,Mailed check,44.07,2046.79,No
+C00551,Female,1,No,No,30,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),91.11,2629.67,Yes
+C00552,Male,0,No,Yes,15,Yes,Fiber optic,Two year,No,Electronic check,81.69,1216.47,No
+C00553,Female,0,No,No,0,Yes,DSL,One year,Yes,Credit card (automatic),55.49,41.28,No
+C00554,Male,0,Yes,No,11,No,Fiber optic,Two year,No,Electronic check,75.24,810.43,No
+C00555,Male,0,Yes,No,69,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),83.14,5656.64,No
+C00556,Male,0,No,Yes,10,Yes,Fiber optic,Two year,No,Credit card (automatic),67.8,760.41,No
+C00557,Male,0,Yes,Yes,1,No,DSL,Two year,No,Credit card (automatic),72.18,130.6,No
+C00558,Male,0,Yes,Yes,59,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),80.05,4639.66,Yes
+C00559,Male,0,Yes,No,30,No,DSL,Month-to-month,No,Bank transfer (automatic),56.72,1598.07,No
+C00560,Male,0,Yes,No,26,Yes,DSL,One year,No,Electronic check,111.75,2829.35,No
+C00561,Female,0,Yes,No,52,Yes,DSL,Month-to-month,Yes,Electronic check,82.38,4327.38,No
+C00562,Female,0,No,Yes,38,No,Fiber optic,One year,No,Mailed check,77.43,2964.39,No
+C00563,Female,0,Yes,No,66,Yes,DSL,One year,No,Bank transfer (automatic),75.65,5056.11,No
+C00564,Male,0,No,Yes,34,Yes,Fiber optic,Two year,Yes,Bank transfer (automatic),61.33,,Yes
+C00565,Female,1,No,No,52,Yes,DSL,Month-to-month,Yes,Credit card (automatic),61.08,3102.18,Yes
+C00566,Female,0,Yes,No,64,Yes,Fiber optic,One year,No,Mailed check,79.0,5129.51,No
+C00567,Female,0,Yes,Yes,33,Yes,DSL,Month-to-month,No,Credit card (automatic),40.83,1303.11,No
+C00568,Male,0,No,No,20,Yes,Fiber optic,Month-to-month,No,Mailed check,96.68,1948.52,No
+C00569,Male,0,No,Yes,71,Yes,Fiber optic,Month-to-month,Yes,Electronic check,74.36,5155.57,No
+C00570,Male,0,Yes,No,16,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),78.11,1204.18,No
+C00571,Female,0,Yes,No,2,Yes,DSL,Month-to-month,No,Electronic check,57.78,196.31,No
+C00572,Female,0,No,Yes,42,Yes,Fiber optic,One year,No,Mailed check,120.0,4982.7,No
+C00573,Female,0,Yes,No,72,Yes,No,One year,No,Credit card (automatic),20.43,1536.12,No
+C00574,Female,0,Yes,No,6,Yes,No,Month-to-month,Yes,Credit card (automatic),18.0,0.0,Yes
+C00575,Female,0,Yes,No,62,Yes,DSL,Month-to-month,Yes,Mailed check,32.0,1939.25,No
+C00576,Male,0,Yes,No,60,Yes,Fiber optic,Month-to-month,No,Electronic check,105.98,6345.09,No
+C00577,Male,0,No,No,67,Yes,DSL,Two year,Yes,Electronic check,105.41,7201.87,No
+C00578,Male,0,Yes,No,30,Yes,DSL,Two year,Yes,Electronic check,54.96,1555.27,No
+C00579,Female,0,Yes,No,18,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),118.97,2195.14,No
+C00580,Female,0,No,No,37,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),105.54,3989.53,No
+C00581,Male,0,Yes,Yes,10,No,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),82.26,764.88,No
+C00582,Female,0,Yes,Yes,61,No,Fiber optic,One year,No,Bank transfer (automatic),80.49,4880.01,No
+C00583,Female,0,No,No,48,Yes,DSL,Month-to-month,Yes,Mailed check,76.52,3684.29,No
+C00584,Female,0,Yes,Yes,35,No,Fiber optic,Month-to-month,Yes,Electronic check,108.94,3694.38,No
+C00585,Male,0,No,Yes,37,Yes,Fiber optic,Month-to-month,Yes,Electronic check,96.93,3550.0,No
+C00586,Male,0,Yes,Yes,51,Yes,DSL,Month-to-month,No,Bank transfer (automatic),55.08,2911.17,No
+C00587,Female,1,Yes,No,38,Yes,Fiber optic,Month-to-month,No,Electronic check,82.64,3182.13,No
+C00588,Male,0,Yes,Yes,61,Yes,No,Month-to-month,Yes,Electronic check,86.53,5265.79,No
+C00589,Male,0,No,No,67,Yes,Fiber optic,One year,Yes,Credit card (automatic),93.28,6258.81,No
+C00590,Male,0,Yes,No,69,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),93.73,6513.84,No
+C00591,Male,0,Yes,No,45,Yes,Fiber optic,Month-to-month,No,Mailed check,100.5,4584.29,No
+C00592,Female,1,No,No,54,Yes,No,One year,Yes,Electronic check,43.83,2322.31,No
+C00593,Male,1,Yes,No,22,No,No,Month-to-month,Yes,Electronic check,39.72,996.62,Yes
+C00594,Female,1,No,No,2,Yes,Fiber optic,One year,No,Mailed check,109.43,324.17,No
+C00595,Male,0,Yes,No,29,Yes,Fiber optic,Two year,No,Mailed check,104.97,3098.31,No
+C00596,Male,0,No,No,63,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),93.6,5829.36,No
+C00597,Male,0,Yes,Yes,9,Yes,Fiber optic,Two year,Yes,Electronic check,69.66,545.32,No
+C00598,Male,0,No,No,39,Yes,No,One year,Yes,Electronic check,46.64,1792.83,No
+C00599,Male,0,Yes,Yes,14,Yes,Fiber optic,One year,No,Electronic check,85.32,1199.34,No
+C00600,Male,0,No,No,31,Yes,Fiber optic,Month-to-month,No,Mailed check,79.29,2316.51,No
+C00601,Male,0,No,No,10,Yes,DSL,Month-to-month,Yes,Mailed check,120.0,1239.58,No
+C00602,Male,0,Yes,Yes,53,Yes,Fiber optic,Month-to-month,No,Electronic check,48.52,2674.56,Yes
+C00603,Female,0,Yes,No,59,Yes,DSL,Two year,Yes,Bank transfer (automatic),95.96,5707.76,No
+C00604,Male,0,Yes,Yes,55,Yes,DSL,One year,Yes,Mailed check,50.43,2719.57,No
+C00605,Male,0,No,No,51,Yes,Fiber optic,Month-to-month,No,Electronic check,90.28,4540.73,Yes
+C00606,Female,0,No,No,17,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),120.0,2063.99,No
+C00607,Male,0,No,Yes,38,Yes,No,Month-to-month,No,Mailed check,18.0,671.74,No
+C00608,Male,0,Yes,Yes,7,Yes,Fiber optic,Month-to-month,Yes,Mailed check,68.9,517.74,No
+C00609,Male,0,No,No,27,Yes,No,One year,No,Mailed check,36.56,1035.26,No
+C00610,Male,0,Yes,Yes,36,Yes,Fiber optic,Month-to-month,Yes,Electronic check,65.82,2456.87,No
+C00611,Female,0,No,No,48,Yes,Fiber optic,One year,Yes,Mailed check,109.1,5146.23,No
+C00612,Male,0,Yes,No,7,Yes,DSL,One year,No,Bank transfer (automatic),58.64,428.21,No
+C00613,Female,0,No,No,59,No,Fiber optic,One year,Yes,Electronic check,103.35,6068.57,No
+C00614,Male,0,No,Yes,33,Yes,DSL,Two year,No,Bank transfer (automatic),38.77,1271.52,No
+C00615,Male,0,No,No,64,Yes,DSL,Month-to-month,No,Electronic check,26.83,1786.27,Yes
+C00616,Female,0,Yes,No,38,Yes,DSL,One year,Yes,Bank transfer (automatic),66.28,2596.49,No
+C00617,Female,0,Yes,Yes,39,Yes,Fiber optic,One year,No,Electronic check,47.79,1975.69,No
+C00618,Female,0,No,No,50,Yes,Fiber optic,Month-to-month,Yes,Electronic check,120.0,6034.05,No
+C00619,Female,0,Yes,Yes,59,Yes,No,Month-to-month,No,Mailed check,18.0,1053.2,No
+C00620,Female,0,Yes,No,11,Yes,No,Month-to-month,No,Bank transfer (automatic),18.0,177.77,No
+C00621,Female,0,No,No,37,Yes,No,Month-to-month,Yes,Bank transfer (automatic),47.34,1612.8,No
+C00622,Female,1,No,No,2,Yes,DSL,Month-to-month,No,Mailed check,57.34,221.86,No
+C00623,Female,0,No,No,34,Yes,No,Month-to-month,Yes,Electronic check,18.0,586.25,Yes
+C00624,Male,0,No,No,59,Yes,Fiber optic,One year,No,Mailed check,120.0,7120.47,No
+C00625,Female,1,Yes,Yes,63,Yes,No,Month-to-month,No,Credit card (automatic),18.0,1188.32,Yes
+C00626,Female,0,Yes,Yes,20,Yes,DSL,Month-to-month,Yes,Electronic check,67.09,1242.17,No
+C00627,Female,0,No,No,28,Yes,DSL,Month-to-month,No,Bank transfer (automatic),66.77,1795.69,No
+C00628,Male,1,Yes,No,40,Yes,No,Month-to-month,No,Mailed check,54.76,2314.16,Yes
+C00629,Female,0,Yes,No,28,No,DSL,Two year,Yes,Electronic check,83.56,2362.91,No
+C00630,Male,0,Yes,No,12,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),66.33,749.51,No
+C00631,Female,0,No,Yes,22,Yes,Fiber optic,Month-to-month,No,Electronic check,78.85,1724.59,Yes
+C00632,Female,0,No,Yes,29,Yes,DSL,Month-to-month,Yes,Mailed check,66.33,2010.47,Yes
+C00633,Female,0,Yes,Yes,37,Yes,DSL,Month-to-month,No,Electronic check,90.72,3431.39,No
+C00634,Female,0,Yes,No,67,Yes,No,One year,No,Bank transfer (automatic),18.0,1088.71,No
+C00635,Male,0,Yes,No,39,Yes,No,One year,Yes,Electronic check,87.45,3541.29,No
+C00636,Female,0,No,No,28,Yes,No,Month-to-month,Yes,Electronic check,18.02,581.85,No
+C00637,Female,0,Yes,Yes,48,Yes,DSL,One year,Yes,Bank transfer (automatic),71.78,3433.24,No
+C00638,Male,0,No,Yes,56,Yes,DSL,Month-to-month,Yes,Credit card (automatic),43.0,2312.66,No
+C00639,Male,0,Yes,No,31,Yes,Fiber optic,Two year,No,Electronic check,54.55,1775.37,No
+C00640,Male,1,Yes,No,35,Yes,Fiber optic,One year,Yes,Mailed check,65.14,2318.01,No
+C00641,Male,0,Yes,No,15,Yes,DSL,Month-to-month,Yes,Credit card (automatic),47.74,599.48,No
+C00642,Male,0,No,No,63,Yes,Fiber optic,One year,No,Mailed check,76.64,4809.75,No
+C00643,Female,0,Yes,No,63,Yes,No,Two year,No,Mailed check,18.0,1384.09,No
+C00644,Male,0,Yes,No,12,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),104.39,1254.0,No
+C00645,Female,0,Yes,No,25,Yes,Fiber optic,Two year,No,Bank transfer (automatic),67.43,1626.39,No
+C00646,Female,0,Yes,No,19,Yes,Fiber optic,Two year,No,Mailed check,64.65,1147.67,No
+C00647,Male,0,Yes,No,67,Yes,DSL,Month-to-month,Yes,Credit card (automatic),62.18,4307.83,No
+C00648,Male,1,No,No,4,Yes,DSL,One year,No,Bank transfer (automatic),96.82,455.1,No
+C00649,Male,1,Yes,Yes,15,Yes,Fiber optic,One year,No,Bank transfer (automatic),92.37,1498.15,No
+C00650,Female,0,Yes,No,22,Yes,Fiber optic,Month-to-month,Yes,Mailed check,84.51,1879.07,No
+C00651,Male,0,Yes,Yes,40,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),51.17,2147.12,No
+C00652,Female,0,No,No,18,Yes,Fiber optic,Two year,Yes,Credit card (automatic),58.43,983.87,No
+C00653,Male,0,Yes,No,39,Yes,DSL,One year,Yes,Credit card (automatic),40.04,1574.57,No
+C00654,Male,0,Yes,No,54,Yes,DSL,Month-to-month,No,Bank transfer (automatic),104.67,5675.14,No
+C00655,Male,1,Yes,No,60,No,DSL,Month-to-month,No,Mailed check,85.26,5226.2,No
+C00656,Male,0,Yes,No,7,Yes,DSL,Month-to-month,Yes,Electronic check,50.46,378.73,No
+C00657,Male,0,Yes,Yes,10,Yes,Fiber optic,Two year,No,Electronic check,72.89,678.86,No
+C00658,Female,0,No,Yes,6,Yes,Fiber optic,One year,No,Credit card (automatic),66.37,403.35,No
+C00659,Female,1,Yes,Yes,66,Yes,No,Month-to-month,Yes,Mailed check,18.0,1053.89,No
+C00660,Female,0,Yes,No,47,Yes,Fiber optic,Two year,No,Electronic check,98.51,4444.29,No
+C00661,Male,0,Yes,No,38,Yes,Fiber optic,Two year,No,Electronic check,79.81,3099.29,No
+C00662,Female,0,Yes,Yes,57,Yes,DSL,Month-to-month,No,Electronic check,120.0,6810.02,No
+C00663,Female,1,No,No,42,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),118.26,4946.01,No
+C00664,Male,0,No,No,17,Yes,DSL,One year,Yes,Bank transfer (automatic),104.74,1847.06,No
+C00665,Male,0,No,No,37,Yes,No,Month-to-month,No,Mailed check,53.78,2101.62,No
+C00666,Male,0,Yes,No,51,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),76.43,3940.69,No
+C00667,Male,1,No,Yes,2,Yes,DSL,One year,No,Mailed check,86.94,328.13,No
+C00668,Male,0,Yes,No,44,Yes,DSL,Two year,No,Credit card (automatic),63.28,2824.54,No
+C00669,Female,0,No,No,36,Yes,DSL,Month-to-month,Yes,Credit card (automatic),112.76,4083.54,No
+C00670,Male,1,No,Yes,5,Yes,No,Two year,Yes,Electronic check,47.11,254.78,No
+C00671,Male,0,No,No,19,Yes,DSL,Two year,Yes,Mailed check,78.56,1389.8,Yes
+C00672,Male,0,No,No,32,Yes,DSL,Month-to-month,Yes,Credit card (automatic),75.18,2482.24,Yes
+C00673,Female,0,Yes,No,25,Yes,DSL,Month-to-month,No,Bank transfer (automatic),115.51,2692.11,No
+C00674,Male,0,Yes,No,21,Yes,Fiber optic,One year,Yes,Credit card (automatic),51.16,1027.46,No
+C00675,Male,0,No,No,47,Yes,Fiber optic,One year,Yes,Mailed check,120.0,5641.83,No
+C00676,Male,0,Yes,No,29,Yes,Fiber optic,Month-to-month,Yes,Electronic check,82.35,2324.97,No
+C00677,Female,0,No,No,36,Yes,Fiber optic,One year,No,Credit card (automatic),51.85,1830.46,No
+C00678,Male,1,No,No,58,Yes,DSL,One year,Yes,Credit card (automatic),53.19,3232.17,No
+C00679,Male,0,No,Yes,6,Yes,No,One year,Yes,Bank transfer (automatic),18.0,196.32,No
+C00680,Male,0,Yes,Yes,26,Yes,DSL,One year,Yes,Mailed check,88.34,2241.97,No
+C00681,Female,0,No,Yes,5,Yes,DSL,Month-to-month,Yes,Electronic check,46.04,192.63,Yes
+C00682,Male,0,Yes,No,67,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),91.22,6009.58,No
+C00683,Male,0,Yes,No,13,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),100.36,1361.08,No
+C00684,Female,1,Yes,No,59,Yes,DSL,Two year,Yes,Bank transfer (automatic),55.2,3236.82,No
+C00685,Male,1,No,No,13,Yes,Fiber optic,Two year,Yes,Electronic check,80.3,886.58,Yes
+C00686,Female,0,No,Yes,23,Yes,Fiber optic,One year,No,Bank transfer (automatic),54.42,1259.72,No
+C00687,Male,0,No,No,44,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),62.29,2775.88,No
+C00688,Female,0,No,No,60,Yes,DSL,One year,No,Credit card (automatic),120.0,7277.05,No
+C00689,Male,0,Yes,No,12,No,Fiber optic,Month-to-month,No,Bank transfer (automatic),106.45,1271.53,No
+C00690,Male,0,Yes,No,15,Yes,DSL,Month-to-month,No,Bank transfer (automatic),65.38,950.89,Yes
+C00691,Male,0,No,No,64,Yes,DSL,Month-to-month,No,Mailed check,56.71,3788.34,No
+C00692,Male,0,Yes,No,23,Yes,Fiber optic,Two year,No,Bank transfer (automatic),85.93,1976.92,No
+C00693,Male,0,Yes,No,15,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),90.25,1411.31,No
+C00694,Female,0,No,No,54,Yes,No,One year,No,Credit card (automatic),26.52,1388.92,No
+C00695,Female,0,No,Yes,6,Yes,Fiber optic,Two year,Yes,Credit card (automatic),100.25,656.69,No
+C00696,Male,0,Yes,Yes,63,Yes,DSL,One year,Yes,Electronic check,48.16,2917.63,No
+C00697,Male,0,No,No,63,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),63.04,3934.55,No
+C00698,Female,0,Yes,Yes,62,Yes,Fiber optic,Two year,No,Credit card (automatic),96.25,5870.84,No
+C00699,Female,0,Yes,Yes,21,Yes,DSL,One year,Yes,Bank transfer (automatic),42.78,849.98,No
+C00700,Male,0,Yes,No,8,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),105.23,941.88,Yes
+C00701,Male,0,No,Yes,31,Yes,DSL,One year,No,Bank transfer (automatic),71.64,2171.85,No
+C00702,Female,0,Yes,No,24,Yes,Fiber optic,Two year,Yes,Mailed check,41.3,1048.66,No
+C00703,Female,0,Yes,No,70,Yes,Fiber optic,Month-to-month,No,Mailed check,89.74,6403.18,No
+C00704,Female,0,No,No,46,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),44.87,2061.81,No
+C00705,Male,1,No,No,68,Yes,No,Month-to-month,No,Credit card (automatic),54.33,3773.94,No
+C00706,Female,0,No,No,54,Yes,No,Month-to-month,No,Electronic check,30.78,1704.61,No
+C00707,Male,0,No,No,52,Yes,DSL,One year,No,Credit card (automatic),118.28,6159.87,Yes
+C00708,Female,0,No,Yes,8,Yes,Fiber optic,Month-to-month,Yes,Mailed check,113.78,970.27,No
+C00709,Female,1,No,No,5,Yes,Fiber optic,Month-to-month,No,Electronic check,60.48,449.6,No
+C00710,Male,0,No,No,3,Yes,DSL,Month-to-month,Yes,Credit card (automatic),,13.46,No
+C00711,Male,1,No,Yes,43,Yes,Fiber optic,Month-to-month,No,Electronic check,68.12,2852.42,No
+C00712,Male,0,Yes,No,14,Yes,DSL,Month-to-month,Yes,Electronic check,41.47,499.15,No
+C00713,Male,0,Yes,No,72,No,No,One year,No,Mailed check,82.64,6029.63,No
+C00714,Male,0,No,No,9,Yes,Fiber optic,Month-to-month,No,Mailed check,86.74,871.01,No
+C00715,Male,0,Yes,No,69,Yes,Fiber optic,Month-to-month,Yes,Electronic check,110.34,7570.5,Yes
+C00716,Male,0,No,Yes,48,Yes,Fiber optic,Two year,No,Electronic check,79.87,3662.88,No
+C00717,Female,0,Yes,No,7,Yes,DSL,Two year,Yes,Mailed check,67.51,418.59,No
+C00718,Female,0,No,Yes,4,No,No,Month-to-month,Yes,Electronic check,36.18,188.55,No
+C00719,Male,1,Yes,Yes,28,Yes,DSL,Month-to-month,Yes,Electronic check,99.66,2785.14,Yes
+C00720,Female,0,No,Yes,24,Yes,DSL,Month-to-month,No,Credit card (automatic),79.79,1929.39,No
+C00721,Male,0,Yes,No,23,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),60.57,1351.24,No
+C00722,Male,0,Yes,No,38,Yes,Fiber optic,Month-to-month,No,Electronic check,120.0,4641.13,Yes
+C00723,Female,0,Yes,No,9,Yes,DSL,Two year,No,Electronic check,64.68,609.58,No
+C00724,Male,0,No,Yes,9,Yes,DSL,One year,Yes,Credit card (automatic),60.61,592.41,No
+C00725,Female,1,Yes,Yes,50,Yes,DSL,Month-to-month,Yes,Mailed check,18.0,912.73,Yes
+C00726,Male,0,No,No,72,Yes,DSL,Two year,Yes,Electronic check,87.86,6367.87,No
+C00727,Female,0,Yes,Yes,19,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),74.53,1452.76,No
+C00728,Female,0,Yes,No,68,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),89.5,6011.75,No
+C00729,Male,0,No,No,25,Yes,DSL,Month-to-month,Yes,Mailed check,61.93,1578.1,No
+C00730,Male,0,Yes,No,24,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),57.62,1446.2,Yes
+C00731,Female,0,Yes,No,6,Yes,Fiber optic,Two year,No,Mailed check,77.76,558.97,No
+C00732,Male,0,No,Yes,30,Yes,Fiber optic,Month-to-month,No,Electronic check,98.58,2990.69,No
+C00733,Male,1,No,Yes,36,Yes,DSL,One year,No,Credit card (automatic),87.98,3090.06,No
+C00734,Female,1,No,No,48,Yes,DSL,Month-to-month,No,Credit card (automatic),66.22,3113.65,No
+C00735,Male,1,Yes,No,11,Yes,DSL,Two year,No,Credit card (automatic),95.72,1018.11,No
+C00736,Male,0,No,No,13,Yes,No,One year,No,Electronic check,35.03,470.55,No
+C00737,Female,0,Yes,Yes,31,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),59.39,1831.31,No
+C00738,Male,1,No,No,5,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),76.96,294.9,Yes
+C00739,Male,0,No,No,10,Yes,Fiber optic,Two year,Yes,Electronic check,53.02,439.82,No
+C00740,Male,0,Yes,No,45,Yes,DSL,Month-to-month,No,Credit card (automatic),77.82,3334.02,No
+C00741,Male,0,Yes,Yes,69,Yes,DSL,Month-to-month,No,Electronic check,33.45,2058.49,No
+C00742,Male,0,Yes,No,41,Yes,DSL,Two year,No,Mailed check,46.31,1888.17,No
+C00743,Female,0,Yes,Yes,10,No,Fiber optic,Month-to-month,No,Credit card (automatic),36.53,550.92,No
+C00744,Male,1,Yes,No,72,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),82.62,6092.38,No
+C00745,Female,0,No,No,38,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),120.0,4481.74,No
+C00746,Male,0,Yes,No,52,Yes,Fiber optic,Month-to-month,Yes,Mailed check,84.07,4383.63,No
+C00747,Female,0,Yes,No,14,Yes,DSL,Month-to-month,No,Credit card (automatic),88.09,1116.09,No
+C00748,Female,0,No,No,42,Yes,No,Month-to-month,Yes,Electronic check,95.81,3919.05,Yes
+C00749,Female,0,Yes,Yes,5,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),97.1,389.7,Yes
+C00750,Male,0,No,Yes,45,Yes,Fiber optic,Month-to-month,No,Electronic check,67.87,3036.11,No
+C00751,Female,0,No,No,14,Yes,Fiber optic,Month-to-month,No,Electronic check,71.31,983.74,Yes
+C00752,Female,0,No,No,66,Yes,Fiber optic,Two year,No,Bank transfer (automatic),87.02,5763.54,No
+C00753,Male,0,Yes,Yes,3,No,DSL,One year,No,Mailed check,56.18,221.6,No
+C00754,Male,1,Yes,Yes,47,Yes,Fiber optic,Month-to-month,Yes,Electronic check,73.05,3406.4,No
+C00755,Female,0,No,No,10,Yes,DSL,Month-to-month,No,Credit card (automatic),96.63,969.2,No
+C00756,Male,0,No,Yes,50,Yes,Fiber optic,One year,No,Mailed check,112.65,5544.99,No
+C00757,Female,0,Yes,Yes,36,Yes,DSL,Month-to-month,No,Credit card (automatic),30.83,1002.32,No
+C00758,Female,0,No,No,70,Yes,DSL,Month-to-month,Yes,Electronic check,51.55,3488.58,No
+C00759,Male,0,No,No,47,Yes,No,One year,Yes,Electronic check,25.4,1245.74,No
+C00760,Female,0,Yes,No,27,Yes,Fiber optic,Month-to-month,No,Mailed check,101.98,2726.43,No
+C00761,Male,0,No,No,6,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),115.58,543.79,Yes
+C00762,Male,0,Yes,Yes,43,Yes,DSL,Two year,No,Mailed check,120.0,5154.95,No
+C00763,Male,0,No,No,32,Yes,Fiber optic,Two year,No,Electronic check,75.36,2311.61,No
+C00764,Female,0,No,No,3,Yes,No,Month-to-month,No,Bank transfer (automatic),26.61,212.66,No
+C00765,Male,0,No,No,42,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),101.71,4225.51,No
+C00766,Male,0,Yes,Yes,15,Yes,Fiber optic,Month-to-month,Yes,Electronic check,69.94,1103.62,Yes
+C00767,Female,0,Yes,Yes,17,Yes,Fiber optic,One year,Yes,Mailed check,83.48,1506.28,No
+C00768,Female,0,No,Yes,0,Yes,DSL,Two year,No,Mailed check,61.62,0.0,No
+C00769,Female,0,No,No,27,Yes,Fiber optic,Two year,Yes,Bank transfer (automatic),21.46,585.5,No
+C00770,Male,0,No,No,15,Yes,No,Month-to-month,Yes,Electronic check,40.08,645.48,Yes
+C00771,Male,1,Yes,No,5,Yes,Fiber optic,Two year,No,Electronic check,82.44,421.44,Yes
+C00772,Female,0,Yes,No,31,Yes,Fiber optic,Month-to-month,No,Electronic check,118.78,3711.07,No
+C00773,Male,0,No,No,16,Yes,Fiber optic,Two year,Yes,Bank transfer (automatic),87.14,1287.87,No
+C00774,Male,1,Yes,No,9,Yes,Fiber optic,Month-to-month,No,Electronic check,55.63,544.99,Yes
+C00775,Male,0,No,Yes,34,Yes,No,Month-to-month,Yes,Bank transfer (automatic),30.55,999.81,No
+C00776,Female,0,Yes,No,4,Yes,Fiber optic,Month-to-month,Yes,Mailed check,34.72,166.84,Yes
+C00777,Female,1,Yes,No,72,Yes,Fiber optic,Two year,No,Mailed check,56.73,4158.16,No
+C00778,Female,0,Yes,Yes,34,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),102.89,3551.76,No
+C00779,Male,0,No,No,72,No,Fiber optic,Month-to-month,No,Credit card (automatic),80.82,5846.94,No
+C00780,Male,0,No,No,64,No,DSL,Month-to-month,Yes,Credit card (automatic),95.06,6135.21,No
+C00781,Male,0,Yes,Yes,71,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),37.83,2741.0,No
+C00782,Female,0,Yes,No,39,Yes,Fiber optic,Two year,No,Electronic check,80.94,3276.3,No
+C00783,Female,1,No,Yes,30,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),75.11,2250.58,Yes
+C00784,Female,1,Yes,Yes,52,Yes,DSL,Month-to-month,Yes,Electronic check,95.9,4999.92,No
+C00785,Male,0,No,Yes,5,Yes,Fiber optic,One year,Yes,Mailed check,103.82,593.67,No
+C00786,Female,0,Yes,No,61,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),103.06,6247.43,Yes
+C00787,Male,0,Yes,No,23,Yes,DSL,Month-to-month,No,Bank transfer (automatic),110.54,2435.6,No
+C00788,Male,1,Yes,Yes,0,No,Fiber optic,Month-to-month,No,Bank transfer (automatic),77.8,39.46,Yes
+C00789,Female,0,No,Yes,17,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),120.0,2023.52,No
+C00790,Female,1,Yes,Yes,17,Yes,Fiber optic,Month-to-month,Yes,Mailed check,60.89,938.53,No
+C00791,Female,0,No,Yes,1,Yes,DSL,Month-to-month,No,Bank transfer (automatic),44.98,85.02,Yes
+C00792,Male,0,Yes,No,48,Yes,DSL,Month-to-month,No,Mailed check,90.82,,No
+C00793,Male,0,Yes,No,6,Yes,Fiber optic,One year,No,Mailed check,49.38,165.9,No
+C00794,Female,0,No,No,61,Yes,DSL,Two year,No,Bank transfer (automatic),86.32,5347.31,No
+C00795,Female,0,No,No,33,Yes,Fiber optic,Two year,Yes,Bank transfer (automatic),89.53,2751.52,No
+C00796,Male,0,Yes,No,52,Yes,Fiber optic,Month-to-month,Yes,Mailed check,113.8,5885.58,No
+C00797,Female,1,Yes,Yes,24,Yes,DSL,Month-to-month,Yes,Electronic check,70.51,1839.48,No
+C00798,Female,0,Yes,Yes,9,Yes,Fiber optic,Two year,No,Mailed check,88.4,769.33,No
+C00799,Female,0,No,No,13,Yes,No,One year,Yes,Mailed check,49.73,653.69,No
+C00800,Female,0,Yes,No,47,Yes,Fiber optic,Month-to-month,Yes,Electronic check,70.43,3371.24,No
+C00801,Female,0,Yes,No,52,Yes,Fiber optic,Month-to-month,Yes,Electronic check,69.34,3468.36,No
+C00802,Male,1,Yes,No,19,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),98.86,1884.11,No
+C00803,Male,0,No,No,26,Yes,DSL,Month-to-month,No,Mailed check,71.27,1858.16,Yes
+C00804,Male,0,Yes,No,68,Yes,DSL,Month-to-month,No,Bank transfer (automatic),61.82,4352.75,No
+C00805,Male,0,No,No,62,Yes,Fiber optic,Month-to-month,Yes,Electronic check,84.93,5166.8,No
+C00806,Male,1,Yes,Yes,30,Yes,Fiber optic,Two year,No,Credit card (automatic),120.0,3569.48,No
+C00807,Female,0,Yes,Yes,17,Yes,DSL,One year,No,Electronic check,60.92,961.37,No
+C00808,Female,1,Yes,Yes,21,Yes,DSL,One year,No,Mailed check,60.2,1181.45,No
+C00809,Male,0,Yes,Yes,39,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),44.31,1818.28,No
+C00810,Female,0,Yes,No,41,Yes,DSL,One year,No,Electronic check,70.94,2910.67,No
+C00811,Male,1,No,No,13,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),103.42,1300.01,No
+C00812,Male,1,Yes,No,4,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),107.9,390.17,Yes
+C00813,Female,1,No,No,36,Yes,Fiber optic,One year,Yes,Electronic check,89.71,3184.5,No
+C00814,Male,0,Yes,Yes,58,Yes,DSL,One year,No,Electronic check,95.9,5524.3,No
+C00815,Male,0,Yes,No,11,Yes,DSL,Two year,Yes,Credit card (automatic),90.28,891.92,No
+C00816,Female,0,Yes,No,29,Yes,Fiber optic,Month-to-month,No,Mailed check,114.82,3309.08,No
+C00817,Female,0,Yes,Yes,11,Yes,Fiber optic,Two year,No,Credit card (automatic),111.61,1198.97,No
+C00818,Male,1,No,Yes,17,Yes,DSL,Month-to-month,Yes,Credit card (automatic),111.25,1830.63,Yes
+C00819,Male,1,Yes,No,44,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),82.76,3653.84,No
+C00820,Female,0,No,Yes,20,No,Fiber optic,Month-to-month,No,Credit card (automatic),53.82,1095.59,No
+C00821,Male,0,No,No,19,Yes,DSL,Month-to-month,Yes,Credit card (automatic),88.59,1638.68,No
+C00822,Female,0,No,No,72,Yes,Fiber optic,Month-to-month,Yes,Mailed check,106.51,7657.19,No
+C00823,Male,0,Yes,No,12,Yes,DSL,Month-to-month,No,Credit card (automatic),111.25,1507.69,No
+C00824,Male,0,Yes,Yes,13,Yes,Fiber optic,One year,No,Mailed check,119.03,1717.02,Yes
+C00825,Female,0,No,No,67,Yes,DSL,Month-to-month,No,Bank transfer (automatic),120.0,7955.67,No
+C00826,Male,0,Yes,No,40,Yes,Fiber optic,Two year,No,Electronic check,102.5,4026.84,No
+C00827,Male,0,Yes,Yes,3,Yes,DSL,Month-to-month,No,Credit card (automatic),77.72,148.41,No
+C00828,Male,0,No,No,31,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),52.38,1708.34,No
+C00829,Female,0,No,No,41,Yes,Fiber optic,Two year,Yes,Credit card (automatic),94.7,3850.82,Yes
+C00830,Female,1,No,No,18,Yes,No,Two year,Yes,Mailed check,23.19,436.59,Yes
+C00831,Female,0,Yes,Yes,40,Yes,Fiber optic,One year,Yes,Mailed check,92.29,3851.36,No
+C00832,Female,0,No,No,47,Yes,Fiber optic,One year,No,Bank transfer (automatic),88.36,4152.08,No
+C00833,Female,0,Yes,Yes,18,Yes,DSL,Month-to-month,No,Credit card (automatic),83.79,1564.72,No
+C00834,Male,0,No,Yes,59,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),,5031.26,No
+C00835,Male,1,No,Yes,33,Yes,DSL,Month-to-month,No,Credit card (automatic),95.38,3100.48,No
+C00836,Male,0,No,No,70,Yes,Fiber optic,Month-to-month,Yes,Electronic check,18.92,1409.13,Yes
+C00837,Female,0,No,Yes,6,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),91.75,482.52,No
+C00838,Female,1,Yes,No,23,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),117.06,2799.57,No
+C00839,Male,1,Yes,No,52,Yes,Fiber optic,Two year,No,Credit card (automatic),120.0,6193.0,No
+C00840,Female,0,Yes,No,65,Yes,Fiber optic,Two year,No,Electronic check,105.3,6806.26,No
+C00841,Male,0,Yes,No,16,Yes,DSL,Two year,Yes,Mailed check,114.12,1738.84,No
+C00842,Male,0,No,No,71,Yes,DSL,One year,No,Electronic check,76.22,5337.68,No
+C00843,Female,0,Yes,Yes,14,Yes,Fiber optic,Month-to-month,No,Mailed check,87.07,1184.84,Yes
+C00844,Female,0,No,Yes,30,Yes,DSL,Month-to-month,Yes,Credit card (automatic),85.24,2362.69,Yes
+C00845,Female,0,Yes,No,22,No,DSL,One year,Yes,Bank transfer (automatic),71.92,1563.57,No
+C00846,Female,1,Yes,No,30,Yes,No,One year,Yes,Credit card (automatic),18.0,499.36,No
+C00847,Female,0,Yes,No,65,Yes,No,Month-to-month,No,Bank transfer (automatic),24.12,1631.0,No
+C00848,Male,0,No,No,53,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),59.2,3171.44,No
+C00849,Male,0,No,No,58,No,Fiber optic,Month-to-month,Yes,Credit card (automatic),100.21,5755.57,No
+C00850,Male,0,No,No,18,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),,1534.36,Yes
+C00851,Male,0,Yes,No,69,Yes,DSL,Month-to-month,Yes,Credit card (automatic),62.99,4327.54,No
+C00852,Male,1,Yes,Yes,31,Yes,Fiber optic,Month-to-month,No,Electronic check,72.83,2376.61,Yes
+C00853,Female,1,No,No,47,Yes,Fiber optic,One year,No,Bank transfer (automatic),99.63,4616.83,No
+C00854,Female,0,No,Yes,50,Yes,No,Two year,Yes,Bank transfer (automatic),56.51,2767.92,No
+C00855,Male,0,Yes,No,48,Yes,No,Month-to-month,Yes,Credit card (automatic),18.0,773.71,No
+C00856,Female,0,No,Yes,43,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),54.81,2238.27,No
+C00857,Female,0,Yes,No,35,Yes,DSL,Two year,No,Electronic check,95.86,3379.66,No
+C00858,Male,1,Yes,No,47,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),52.62,2489.37,Yes
+C00859,Male,0,No,Yes,66,Yes,DSL,One year,No,Credit card (automatic),85.69,5758.16,No
+C00860,Male,0,Yes,Yes,28,Yes,No,Month-to-month,Yes,Electronic check,77.42,2251.07,No
+C00861,Male,0,Yes,No,37,Yes,DSL,One year,Yes,Electronic check,112.48,4353.53,No
+C00862,Female,0,No,Yes,13,Yes,DSL,Month-to-month,No,Bank transfer (automatic),90.45,1169.94,No
+C00863,Male,0,No,No,25,Yes,Fiber optic,Two year,Yes,Bank transfer (automatic),104.72,2597.16,No
+C00864,Male,0,Yes,No,56,No,Fiber optic,Two year,No,Bank transfer (automatic),120.0,6615.98,No
+C00865,Male,0,Yes,Yes,46,Yes,Fiber optic,Month-to-month,No,Electronic check,28.64,1373.17,No
+C00866,Male,0,No,Yes,15,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),60.39,915.33,No
+C00867,Male,0,No,No,39,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),108.21,4272.29,No
+C00868,Female,0,No,No,59,Yes,DSL,One year,No,Credit card (automatic),63.57,3659.5,No
+C00869,Female,0,No,Yes,9,Yes,DSL,One year,No,Mailed check,102.99,955.04,No
+C00870,Female,1,Yes,No,4,Yes,Fiber optic,Month-to-month,Yes,Mailed check,86.02,360.5,No
+C00871,Female,0,No,No,28,Yes,DSL,Two year,Yes,Electronic check,75.29,2119.24,No
+C00872,Female,0,Yes,No,47,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),80.13,3711.45,No
+C00873,Female,0,Yes,No,22,Yes,DSL,Month-to-month,No,Bank transfer (automatic),58.94,1391.83,No
+C00874,Male,0,No,No,59,No,DSL,Month-to-month,Yes,Mailed check,58.32,3604.9,No
+C00875,Male,0,Yes,No,61,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),93.78,5631.75,No
+C00876,Male,0,No,No,38,Yes,DSL,Month-to-month,No,Credit card (automatic),52.64,,No
+C00877,Male,1,Yes,No,27,Yes,Fiber optic,Month-to-month,No,Electronic check,110.83,2762.18,No
+C00878,Male,0,No,No,3,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),103.33,363.48,No
+C00879,Male,0,No,Yes,59,Yes,DSL,Two year,Yes,Bank transfer (automatic),99.49,5720.3,No
+C00880,Female,0,Yes,No,65,Yes,Fiber optic,Month-to-month,No,Electronic check,58.78,3778.7,No
+C00881,Male,0,Yes,Yes,32,Yes,DSL,Two year,Yes,Electronic check,29.51,839.28,No
+C00882,Female,0,No,Yes,37,Yes,Fiber optic,One year,Yes,Mailed check,86.9,3198.05,No
+C00883,Female,0,Yes,Yes,55,Yes,DSL,One year,No,Electronic check,120.0,6667.1,No
+C00884,Male,0,Yes,Yes,50,No,Fiber optic,Month-to-month,Yes,Mailed check,118.66,5784.41,No
+C00885,Male,0,Yes,No,9,Yes,Fiber optic,One year,No,Electronic check,73.14,629.5,No
+C00886,Female,1,No,No,49,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),97.61,4741.82,No
+C00887,Female,0,Yes,No,67,Yes,No,Month-to-month,Yes,Bank transfer (automatic),55.19,3824.21,No
+C00888,Female,1,No,Yes,54,No,DSL,Month-to-month,Yes,Mailed check,37.79,2075.2,No
+C00889,Female,0,Yes,No,35,Yes,No,Month-to-month,No,Credit card (automatic),71.24,2399.22,Yes
+C00890,Female,0,Yes,No,38,Yes,Fiber optic,Two year,Yes,Electronic check,82.81,3109.08,No
+C00891,Male,0,Yes,No,18,Yes,No,Two year,Yes,Bank transfer (automatic),34.73,749.63,No
+C00892,Male,0,No,No,48,Yes,No,One year,Yes,Bank transfer (automatic),37.59,1861.47,No
+C00893,Male,0,Yes,No,17,Yes,No,Month-to-month,Yes,Credit card (automatic),65.61,1041.91,No
+C00894,Male,0,Yes,No,24,No,DSL,Two year,No,Electronic check,53.12,1253.51,No
+C00895,Male,0,No,No,19,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),44.33,823.46,No
+C00896,Male,1,Yes,No,24,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),95.07,2238.64,Yes
+C00897,Female,0,Yes,No,26,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),35.91,796.84,No
+C00898,Female,0,Yes,No,6,Yes,DSL,One year,Yes,Electronic check,64.47,332.61,Yes
+C00899,Male,0,Yes,Yes,52,Yes,No,Month-to-month,Yes,Credit card (automatic),66.67,3577.98,No
+C00900,Female,0,No,No,32,Yes,DSL,Month-to-month,No,Mailed check,86.48,2736.87,No
+C00901,Female,1,No,No,69,Yes,Fiber optic,One year,Yes,Mailed check,113.06,7792.88,No
+C00902,Female,0,No,Yes,13,Yes,Fiber optic,Month-to-month,Yes,Electronic check,102.51,1343.87,No
+C00903,Male,0,No,No,48,Yes,DSL,Month-to-month,Yes,Electronic check,120.0,5937.45,No
+C00904,Female,0,Yes,No,13,Yes,Fiber optic,Month-to-month,No,Mailed check,72.29,940.48,Yes
+C00905,Male,0,Yes,Yes,39,Yes,DSL,One year,No,Electronic check,81.95,3283.57,No
+C00906,Female,0,Yes,Yes,35,Yes,Fiber optic,Two year,No,Bank transfer (automatic),76.05,2613.9,No
+C00907,Female,0,No,Yes,32,Yes,Fiber optic,Two year,No,Bank transfer (automatic),110.92,3528.69,Yes
+C00908,Female,0,Yes,No,47,Yes,DSL,One year,Yes,Mailed check,70.46,3312.62,No
+C00909,Female,0,No,Yes,60,Yes,Fiber optic,One year,No,Bank transfer (automatic),120.0,7138.07,No
+C00910,Male,0,Yes,No,23,Yes,DSL,One year,No,Bank transfer (automatic),58.73,1334.49,No
+C00911,Female,0,No,No,62,Yes,Fiber optic,Month-to-month,Yes,Electronic check,120.0,7511.04,No
+C00912,Female,0,Yes,No,13,Yes,No,Month-to-month,No,Mailed check,51.83,609.76,Yes
+C00913,Male,0,No,No,21,No,DSL,One year,No,Credit card (automatic),71.19,1495.0,No
+C00914,Male,1,No,Yes,22,Yes,Fiber optic,One year,No,Electronic check,100.56,2269.02,Yes
+C00915,Female,0,No,Yes,69,No,Fiber optic,Month-to-month,Yes,Credit card (automatic),93.53,6387.61,No
+C00916,Male,0,Yes,No,8,Yes,Fiber optic,Two year,No,Credit card (automatic),95.9,854.83,No
+C00917,Male,1,Yes,Yes,28,Yes,Fiber optic,One year,No,Mailed check,81.83,2297.07,No
+C00918,Female,0,No,Yes,30,Yes,Fiber optic,Month-to-month,Yes,Mailed check,69.46,2070.59,Yes
+C00919,Male,0,Yes,No,58,Yes,Fiber optic,Month-to-month,No,Electronic check,78.62,4399.31,No
+C00920,Male,0,No,Yes,35,Yes,DSL,Month-to-month,No,Bank transfer (automatic),29.92,1017.31,No
+C00921,Male,0,No,No,70,Yes,Fiber optic,Month-to-month,Yes,Electronic check,108.05,7593.23,No
+C00922,Female,1,No,No,54,Yes,No,Month-to-month,Yes,Credit card (automatic),18.0,1111.63,No
+C00923,Female,0,No,No,51,Yes,DSL,Month-to-month,Yes,Mailed check,66.56,3439.99,No
+C00924,Female,0,No,No,54,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),103.2,5662.9,No
+C00925,Male,0,Yes,No,11,Yes,DSL,Month-to-month,No,Credit card (automatic),92.98,926.05,Yes
+C00926,Male,0,Yes,No,32,Yes,Fiber optic,One year,Yes,Mailed check,42.63,1354.01,No
+C00927,Female,0,Yes,No,42,Yes,Fiber optic,One year,No,Bank transfer (automatic),84.7,3655.06,No
+C00928,Female,0,Yes,No,15,No,Fiber optic,Month-to-month,No,Electronic check,98.49,1406.33,Yes
+C00929,Male,0,No,Yes,8,No,DSL,Month-to-month,No,Electronic check,73.3,663.62,No
+C00930,Male,0,Yes,No,9,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),120.0,1138.67,Yes
+C00931,Male,0,Yes,Yes,57,Yes,No,Month-to-month,No,Mailed check,18.0,1047.98,No
+C00932,Female,0,No,Yes,47,Yes,Fiber optic,Month-to-month,No,Mailed check,35.77,1654.89,No
+C00933,Male,0,No,Yes,20,Yes,Fiber optic,Month-to-month,No,Electronic check,107.26,2066.3,No
+C00934,Female,0,Yes,No,53,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),73.57,4041.24,No
+C00935,Male,0,No,No,50,Yes,Fiber optic,Two year,Yes,Mailed check,43.04,2202.55,No
+C00936,Female,0,Yes,No,59,Yes,Fiber optic,Month-to-month,No,Mailed check,83.04,4926.61,No
+C00937,Female,0,No,No,66,Yes,DSL,Two year,No,Mailed check,102.76,6749.13,No
+C00938,Female,0,No,Yes,64,Yes,DSL,Month-to-month,No,Mailed check,40.42,2589.91,No
+C00939,Male,0,No,No,13,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),120.0,1573.18,No
+C00940,Male,0,No,No,56,Yes,No,Two year,No,Credit card (automatic),18.0,1039.99,No
+C00941,Female,0,No,No,28,Yes,No,Month-to-month,Yes,Bank transfer (automatic),39.18,1155.79,No
+C00942,Male,0,No,Yes,29,Yes,No,One year,Yes,Electronic check,18.0,459.4,No
+C00943,Female,0,No,Yes,47,No,Fiber optic,Two year,Yes,Credit card (automatic),88.04,4020.55,No
+C00944,Female,0,Yes,No,43,Yes,DSL,One year,Yes,Mailed check,68.66,2959.12,No
+C00945,Female,0,No,No,30,Yes,Fiber optic,Month-to-month,No,Electronic check,49.76,1353.02,No
+C00946,Male,0,No,No,72,Yes,No,Month-to-month,No,Electronic check,107.65,7724.91,No
+C00947,Female,0,No,No,12,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),74.62,854.7,No
+C00948,Male,0,No,No,7,Yes,Fiber optic,Month-to-month,No,Mailed check,74.64,561.82,Yes
+C00949,Female,0,No,No,2,Yes,Fiber optic,Month-to-month,Yes,Electronic check,111.23,381.07,No
+C00950,Female,0,Yes,Yes,59,Yes,Fiber optic,Two year,No,Credit card (automatic),120.0,6924.43,No
+C00951,Female,0,Yes,Yes,29,Yes,No,One year,Yes,Mailed check,65.16,2071.57,No
+C00952,Male,0,Yes,Yes,31,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),56.97,1747.42,Yes
+C00953,Female,0,No,No,47,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),92.35,4368.27,No
+C00954,Male,0,No,No,31,Yes,DSL,One year,No,Electronic check,24.97,660.88,No
+C00955,Male,0,Yes,No,41,Yes,Fiber optic,Two year,No,Bank transfer (automatic),109.54,4570.89,No
+C00956,Female,1,Yes,No,4,Yes,DSL,Month-to-month,No,Bank transfer (automatic),31.12,127.8,Yes
+C00957,Male,0,No,No,11,Yes,No,Month-to-month,No,Electronic check,18.0,193.08,No
+C00958,Male,0,No,No,68,Yes,Fiber optic,Two year,No,Mailed check,86.92,5755.57,No
+C00959,Female,1,No,No,32,Yes,Fiber optic,Two year,Yes,Mailed check,98.13,3146.06,No
+C00960,Female,1,Yes,No,12,No,DSL,Two year,No,Electronic check,65.48,853.43,Yes
+C00961,Female,0,Yes,No,26,No,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),120.0,3101.1,Yes
+C00962,Male,1,Yes,No,24,Yes,Fiber optic,Month-to-month,Yes,Mailed check,105.08,2615.86,No
+C00963,Female,1,Yes,No,20,Yes,DSL,Month-to-month,No,Credit card (automatic),88.12,1853.03,Yes
+C00964,Male,0,No,No,21,Yes,No,Month-to-month,Yes,Credit card (automatic),18.0,326.71,Yes
+C00965,Male,0,Yes,No,53,Yes,Fiber optic,Two year,Yes,Bank transfer (automatic),120.0,6487.61,No
+C00966,Male,0,No,No,7,Yes,Fiber optic,Month-to-month,Yes,Electronic check,66.92,472.06,No
+C00967,Female,0,No,No,22,Yes,DSL,One year,No,Electronic check,115.44,2543.66,No
+C00968,Male,0,Yes,Yes,34,Yes,Fiber optic,Two year,No,Electronic check,120.0,4087.92,No
+C00969,Female,0,Yes,No,39,Yes,Fiber optic,Two year,Yes,Mailed check,99.82,3898.53,No
+C00970,Female,0,No,No,64,Yes,No,One year,No,Credit card (automatic),62.8,3808.79,No
+C00971,Female,0,Yes,Yes,67,Yes,DSL,Two year,Yes,Electronic check,18.0,1191.16,No
+C00972,Female,0,Yes,No,21,Yes,No,Month-to-month,Yes,Bank transfer (automatic),32.12,565.4,No
+C00973,Female,0,No,Yes,39,Yes,Fiber optic,Month-to-month,Yes,Electronic check,114.55,4597.56,No
+C00974,Female,0,No,No,1,Yes,DSL,Month-to-month,Yes,Mailed check,95.11,222.0,No
+C00975,Female,0,No,No,45,Yes,DSL,Two year,No,Bank transfer (automatic),41.51,1936.11,No
+C00976,Female,0,Yes,Yes,11,Yes,DSL,Two year,Yes,Credit card (automatic),64.66,692.18,Yes
+C00977,Male,1,Yes,No,5,Yes,No,Month-to-month,Yes,Credit card (automatic),18.0,9.36,No
+C00978,Female,1,Yes,No,49,Yes,DSL,Month-to-month,No,Bank transfer (automatic),82.32,3981.07,No
+C00979,Male,1,Yes,No,13,Yes,Fiber optic,Month-to-month,Yes,Electronic check,39.92,674.37,No
+C00980,Male,1,Yes,Yes,34,Yes,Fiber optic,Month-to-month,No,Mailed check,115.26,3863.46,No
+C00981,Male,0,No,No,7,Yes,No,Two year,No,Credit card (automatic),66.57,277.54,Yes
+C00982,Male,0,Yes,No,54,Yes,Fiber optic,Month-to-month,No,Electronic check,75.14,4139.97,No
+C00983,Male,0,No,No,55,Yes,Fiber optic,One year,No,Bank transfer (automatic),100.03,5621.69,No
+C00984,Male,0,No,Yes,41,Yes,DSL,One year,Yes,Bank transfer (automatic),66.57,2862.11,No
+C00985,Male,1,No,No,61,Yes,No,Month-to-month,Yes,Credit card (automatic),43.05,2709.12,No
+C00986,Male,0,Yes,No,31,Yes,DSL,Month-to-month,No,Electronic check,43.32,1439.04,No
+C00987,Female,0,Yes,No,13,Yes,DSL,Two year,Yes,Electronic check,87.56,1142.51,No
+C00988,Female,0,No,No,11,Yes,No,One year,Yes,Electronic check,18.0,31.9,Yes
+C00989,Male,0,Yes,Yes,16,Yes,DSL,Month-to-month,No,Mailed check,26.25,422.23,No
+C00990,Female,0,No,Yes,14,Yes,DSL,Month-to-month,No,Bank transfer (automatic),68.95,1015.03,No
+C00991,Male,0,Yes,No,23,Yes,Fiber optic,Two year,Yes,Electronic check,81.72,1868.74,No
+C00992,Female,1,Yes,No,15,Yes,DSL,Two year,No,Bank transfer (automatic),78.81,1167.68,No
+C00993,Female,0,No,Yes,43,Yes,DSL,Two year,No,Electronic check,55.76,2320.55,No
+C00994,Male,0,No,No,10,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),120.0,1119.86,No
+C00995,Male,0,Yes,No,45,No,Fiber optic,Two year,Yes,Mailed check,91.02,4242.95,No
+C00996,Male,0,No,Yes,24,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),92.82,2377.63,Yes
+C00997,Female,0,Yes,Yes,50,Yes,DSL,One year,Yes,Mailed check,76.93,3846.29,No
+C00998,Male,0,No,No,37,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),112.07,4169.11,No
+C00999,Male,0,No,No,66,Yes,Fiber optic,One year,Yes,Electronic check,101.4,6613.93,No
+C01000,Male,1,No,Yes,32,Yes,DSL,Two year,No,Electronic check,83.05,2709.01,No
+C01001,Male,0,No,No,21,Yes,DSL,Two year,No,Electronic check,90.4,2039.17,No
+C01002,Male,0,Yes,No,43,Yes,DSL,Month-to-month,Yes,Mailed check,26.38,1012.0,No
+C01003,Male,0,No,No,48,Yes,Fiber optic,One year,Yes,Credit card (automatic),42.33,2068.95,No
+C01004,Female,0,Yes,No,32,Yes,DSL,Two year,No,Electronic check,70.1,2286.32,No
+C01005,Male,0,Yes,No,40,Yes,Fiber optic,Two year,Yes,Credit card (automatic),82.06,3324.61,No
+C01006,Male,1,Yes,No,34,Yes,No,One year,No,Bank transfer (automatic),51.5,1882.43,No
+C01007,Male,0,Yes,Yes,22,No,DSL,Month-to-month,Yes,Mailed check,72.5,1757.88,No
+C01008,Male,0,No,No,22,Yes,Fiber optic,Month-to-month,No,Mailed check,101.55,2215.42,Yes
+C01009,Male,0,Yes,Yes,66,Yes,DSL,Two year,No,Credit card (automatic),40.86,2750.61,No
+C01010,Female,0,Yes,No,49,Yes,DSL,One year,No,Bank transfer (automatic),71.73,3521.51,No
+C01011,Male,0,Yes,Yes,6,Yes,Fiber optic,One year,Yes,Electronic check,53.47,270.25,No
+C01012,Female,0,No,No,70,No,Fiber optic,One year,Yes,Credit card (automatic),96.67,6788.57,No
+C01013,Female,0,No,Yes,51,No,No,Month-to-month,No,Mailed check,18.0,971.72,No
+C01014,Male,0,No,Yes,3,Yes,Fiber optic,Month-to-month,Yes,Electronic check,95.71,304.48,Yes
+C01015,Male,0,Yes,Yes,53,Yes,DSL,Two year,No,Credit card (automatic),35.28,1799.35,No
+C01016,Female,0,Yes,No,43,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),77.41,3291.55,No
+C01017,Female,0,No,No,66,Yes,DSL,One year,Yes,Mailed check,94.37,6191.95,No
+C01018,Female,1,No,Yes,35,Yes,No,One year,Yes,Bank transfer (automatic),42.68,1426.4,No
+C01019,Female,0,No,No,37,Yes,Fiber optic,Two year,No,Electronic check,45.86,1721.9,No
+C01020,Female,0,No,No,22,Yes,DSL,Month-to-month,No,Credit card (automatic),55.19,1247.63,No
+C01021,Female,0,No,No,23,Yes,Fiber optic,One year,No,Mailed check,49.47,1216.17,No
+C01022,Male,0,No,No,45,Yes,Fiber optic,Month-to-month,Yes,Mailed check,44.63,1939.74,No
+C01023,Male,0,Yes,No,60,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),89.94,5350.2,No
+C01024,Male,0,Yes,Yes,65,Yes,DSL,Month-to-month,Yes,Mailed check,86.01,5715.02,No
+C01025,Female,0,Yes,No,56,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),83.02,4635.96,No
+C01026,Female,0,Yes,Yes,44,Yes,DSL,Two year,Yes,Bank transfer (automatic),87.07,3833.49,Yes
+C01027,Female,0,Yes,No,36,Yes,Fiber optic,Two year,Yes,Mailed check,86.7,3107.19,No
+C01028,Male,0,No,No,24,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),80.17,2014.72,Yes
+C01029,Female,0,Yes,No,56,Yes,DSL,Two year,Yes,Mailed check,45.17,2623.26,No
+C01030,Female,0,Yes,No,23,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),76.0,1837.06,No
+C01031,Female,1,Yes,No,19,No,Fiber optic,One year,No,Mailed check,53.97,1027.56,No
+C01032,Male,0,Yes,No,63,Yes,DSL,Two year,Yes,Bank transfer (automatic),50.87,3135.02,No
+C01033,Female,0,Yes,Yes,43,Yes,No,One year,No,Bank transfer (automatic),39.22,1840.48,No
+C01034,Female,1,Yes,Yes,25,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),84.05,2169.75,No
+C01035,Male,0,No,No,63,Yes,Fiber optic,Month-to-month,No,Electronic check,120.0,7523.47,No
+C01036,Male,0,No,No,70,Yes,Fiber optic,Month-to-month,No,Electronic check,53.36,3849.11,No
+C01037,Female,1,Yes,No,23,Yes,DSL,Two year,Yes,Credit card (automatic),68.87,1541.16,No
+C01038,Female,0,No,Yes,38,Yes,No,One year,No,Credit card (automatic),18.0,796.86,No
+C01039,Male,0,No,No,35,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),77.31,2824.11,No
+C01040,Male,0,No,Yes,51,Yes,Fiber optic,Month-to-month,No,Mailed check,78.32,3920.6,No
+C01041,Male,0,Yes,Yes,69,Yes,No,Two year,Yes,Mailed check,58.12,4056.82,No
+C01042,Female,0,No,Yes,40,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),75.76,3092.98,No
+C01043,Female,0,Yes,No,58,Yes,Fiber optic,One year,No,Bank transfer (automatic),82.22,4977.95,No
+C01044,Male,0,Yes,No,43,Yes,DSL,One year,No,Mailed check,61.24,2573.94,No
+C01045,Female,0,Yes,No,64,Yes,DSL,Month-to-month,Yes,Electronic check,36.97,2480.68,No
+C01046,Female,0,No,No,29,Yes,Fiber optic,Month-to-month,No,Electronic check,70.7,2051.69,No
+C01047,Male,0,Yes,No,28,Yes,Fiber optic,Month-to-month,No,Mailed check,77.45,2069.29,No
+C01048,Male,1,Yes,No,30,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),88.85,2655.9,Yes
+C01049,Female,0,Yes,No,72,Yes,Fiber optic,One year,No,Mailed check,100.97,7270.04,No
+C01050,Male,0,Yes,No,44,Yes,DSL,Two year,No,Bank transfer (automatic),66.14,2825.45,No
+C01051,Female,0,No,No,11,Yes,DSL,Month-to-month,Yes,Mailed check,65.7,747.67,Yes
+C01052,Male,0,Yes,Yes,2,Yes,Fiber optic,Month-to-month,No,Mailed check,43.98,164.58,No
+C01053,Male,0,Yes,Yes,37,Yes,DSL,Month-to-month,No,Bank transfer (automatic),85.49,3182.19,No
+C01054,Female,1,Yes,No,58,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),69.6,3993.45,No
+C01055,Male,0,Yes,No,34,Yes,Fiber optic,One year,No,Credit card (automatic),105.68,3581.24,No
+C01056,Female,0,Yes,No,40,Yes,Fiber optic,One year,No,Credit card (automatic),119.91,4796.04,No
+C01057,Male,1,No,No,58,Yes,Fiber optic,One year,No,Mailed check,82.3,4790.79,No
+C01058,Female,0,Yes,Yes,37,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),61.42,2361.33,No
+C01059,Female,0,Yes,No,66,Yes,Fiber optic,One year,Yes,Mailed check,86.58,5736.04,No
+C01060,Male,0,No,No,46,Yes,DSL,Month-to-month,Yes,Credit card (automatic),80.72,3600.9,No
+C01061,Male,0,No,No,53,Yes,Fiber optic,Two year,Yes,Bank transfer (automatic),79.11,4147.84,No
+C01062,Female,0,Yes,Yes,57,Yes,Fiber optic,One year,Yes,Credit card (automatic),72.9,4168.58,No
+C01063,Male,0,Yes,Yes,45,Yes,DSL,Two year,No,Mailed check,86.09,3963.98,No
+C01064,Male,1,Yes,No,3,Yes,Fiber optic,Month-to-month,No,Electronic check,99.44,402.15,Yes
+C01065,Female,1,No,No,31,Yes,No,Month-to-month,Yes,Electronic check,28.34,1020.51,No
+C01066,Male,1,Yes,No,10,Yes,DSL,One year,No,Bank transfer (automatic),30.65,316.95,No
+C01067,Male,0,Yes,No,37,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),98.41,3702.23,No
+C01068,Female,0,No,No,10,No,No,One year,Yes,Bank transfer (automatic),18.0,63.64,No
+C01069,Female,1,Yes,No,37,Yes,No,Month-to-month,Yes,Credit card (automatic),42.36,1601.71,No
+C01070,Male,0,Yes,No,25,No,Fiber optic,Two year,Yes,Mailed check,90.78,2183.48,Yes
+C01071,Female,0,No,No,1,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),39.78,34.78,No
+C01072,Male,0,Yes,No,9,Yes,No,Two year,Yes,Credit card (automatic),39.03,593.66,No
+C01073,Male,0,No,No,36,Yes,Fiber optic,Month-to-month,No,Electronic check,99.86,3619.24,No
+C01074,Female,0,No,No,5,Yes,DSL,Month-to-month,Yes,Credit card (automatic),87.93,370.54,Yes
+C01075,Female,1,Yes,No,62,Yes,DSL,Month-to-month,Yes,Electronic check,74.93,4678.28,No
+C01076,Male,0,No,No,55,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),37.57,2024.98,No
+C01077,Female,0,No,No,51,Yes,Fiber optic,Two year,Yes,Mailed check,118.93,5988.57,No
+C01078,Female,1,No,No,12,Yes,DSL,Two year,Yes,Mailed check,82.28,1155.61,No
+C01079,Male,0,Yes,No,58,Yes,DSL,Two year,No,Credit card (automatic),41.92,2516.7,No
+C01080,Male,0,Yes,No,46,No,Fiber optic,Two year,Yes,Bank transfer (automatic),67.31,3123.9,No
+C01081,Male,0,Yes,No,28,Yes,Fiber optic,One year,Yes,Electronic check,92.78,2566.49,No
+C01082,Male,0,No,No,0,No,No,Month-to-month,Yes,Electronic check,53.99,0.0,No
+C01083,Male,0,Yes,No,38,Yes,Fiber optic,Two year,No,Electronic check,74.8,2965.8,Yes
+C01084,Female,0,No,No,58,Yes,No,Month-to-month,Yes,Mailed check,57.64,3367.65,No
+C01085,Male,0,No,No,2,Yes,No,Two year,No,Electronic check,18.0,0.0,No
+C01086,Male,0,No,No,3,Yes,DSL,Month-to-month,No,Mailed check,45.94,331.5,Yes
+C01087,Male,0,Yes,No,27,Yes,Fiber optic,One year,Yes,Credit card (automatic),35.39,970.17,No
+C01088,Male,0,Yes,Yes,37,Yes,DSL,Month-to-month,No,Credit card (automatic),49.56,1861.19,No
+C01089,Female,0,No,No,34,Yes,No,Month-to-month,No,Credit card (automatic),74.7,2626.74,No
+C01090,Male,0,Yes,No,31,Yes,DSL,Month-to-month,Yes,Mailed check,120.0,3757.23,No
+C01091,Female,1,Yes,Yes,18,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),92.86,1731.23,No
+C01092,Male,0,No,No,4,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),71.04,250.26,No
+C01093,Female,0,No,No,2,Yes,DSL,Month-to-month,No,Electronic check,66.46,34.54,Yes
+C01094,Female,0,No,Yes,7,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),98.83,714.23,Yes
+C01095,Female,0,No,No,50,Yes,DSL,One year,Yes,Bank transfer (automatic),32.93,1761.03,No
+C01096,Male,0,Yes,No,57,No,Fiber optic,Month-to-month,Yes,Mailed check,72.69,4091.51,No
+C01097,Male,0,Yes,No,31,Yes,Fiber optic,Two year,Yes,Mailed check,120.0,3661.76,No
+C01098,Female,1,Yes,No,5,Yes,Fiber optic,Month-to-month,Yes,Mailed check,60.86,401.98,Yes
+C01099,Female,0,Yes,No,30,Yes,Fiber optic,One year,Yes,Electronic check,68.27,2011.52,No
+C01100,Female,1,No,No,71,Yes,No,Month-to-month,No,Electronic check,37.33,2617.59,No
+C01101,Female,1,Yes,No,18,Yes,DSL,Month-to-month,No,Mailed check,79.08,1393.59,No
+C01102,Male,0,No,Yes,35,Yes,Fiber optic,One year,Yes,Electronic check,71.37,2492.75,Yes
+C01103,Female,0,No,No,39,Yes,No,One year,No,Bank transfer (automatic),38.92,1391.99,No
+C01104,Female,0,No,No,24,Yes,Fiber optic,Month-to-month,No,Mailed check,102.2,2409.65,No
+C01105,Female,1,Yes,No,31,Yes,DSL,Month-to-month,No,Mailed check,120.0,3738.43,No
+C01106,Female,0,Yes,No,34,No,No,Month-to-month,No,Electronic check,33.84,1168.42,No
+C01107,Male,0,No,No,34,Yes,DSL,Month-to-month,Yes,Credit card (automatic),70.97,2505.62,No
+C01108,Male,1,No,No,52,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),120.0,6387.15,No
+C01109,Female,0,Yes,Yes,42,Yes,Fiber optic,One year,No,Mailed check,73.27,3198.34,No
+C01110,Male,0,Yes,No,3,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),53.89,234.84,Yes
+C01111,Female,0,No,No,0,Yes,DSL,One year,No,Mailed check,78.26,0.0,Yes
+C01112,Female,1,No,No,29,Yes,DSL,Month-to-month,Yes,Electronic check,98.9,2818.25,No
+C01113,Female,1,Yes,No,66,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),96.03,6339.41,No
+C01114,Female,0,Yes,No,2,Yes,DSL,Month-to-month,No,Credit card (automatic),69.57,185.99,No
+C01115,Female,0,No,No,5,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),50.79,319.71,No
+C01116,Male,0,No,No,49,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),85.54,4241.31,Yes
+C01117,Male,0,No,Yes,32,No,Fiber optic,Two year,No,Electronic check,117.83,3760.87,No
+C01118,Male,0,Yes,No,16,Yes,DSL,One year,Yes,Bank transfer (automatic),41.15,721.35,No
+C01119,Female,0,Yes,No,15,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),65.88,1089.07,Yes
+C01120,Female,0,No,No,48,Yes,No,Month-to-month,No,Mailed check,27.31,1381.29,No
+C01121,Female,0,No,No,38,Yes,Fiber optic,Two year,Yes,Electronic check,69.56,2640.72,No
+C01122,Female,0,No,Yes,46,Yes,DSL,Month-to-month,No,Credit card (automatic),78.2,3530.49,No
+C01123,Female,0,Yes,No,20,Yes,DSL,Month-to-month,No,Mailed check,83.08,1592.99,No
+C01124,Male,0,Yes,No,38,Yes,DSL,Two year,Yes,Mailed check,82.82,3092.66,No
+C01125,Male,0,Yes,No,62,Yes,No,Month-to-month,Yes,Bank transfer (automatic),18.0,1136.57,Yes
+C01126,Male,0,Yes,Yes,23,Yes,DSL,Month-to-month,Yes,Mailed check,30.85,751.13,No
+C01127,Male,1,No,Yes,28,No,DSL,Month-to-month,Yes,Bank transfer (automatic),78.56,2086.52,No
+C01128,Male,0,Yes,No,11,Yes,Fiber optic,One year,Yes,Bank transfer (automatic),74.35,777.53,No
+C01129,Male,0,No,No,46,Yes,DSL,Month-to-month,No,Mailed check,117.96,5445.62,No
+C01130,Female,1,No,Yes,2,Yes,DSL,One year,No,Electronic check,119.11,166.25,No
+C01131,Male,0,No,Yes,18,Yes,No,Month-to-month,No,Electronic check,86.77,1596.57,Yes
+C01132,Male,0,No,No,52,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),63.5,3277.41,No
+C01133,Male,0,Yes,Yes,1,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),86.23,28.36,No
+C01134,Male,1,No,No,72,Yes,Fiber optic,Two year,Yes,Mailed check,108.77,7835.7,No
+C01135,Female,0,Yes,No,29,Yes,DSL,Month-to-month,No,Mailed check,90.96,2669.22,No
+C01136,Male,1,Yes,Yes,29,Yes,DSL,One year,No,Bank transfer (automatic),63.14,1763.18,No
+C01137,Female,0,Yes,No,39,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),118.98,4620.81,No
+C01138,Male,0,Yes,Yes,46,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),87.01,4039.87,No
+C01139,Male,0,No,No,33,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),90.2,2915.63,Yes
+C01140,Male,0,Yes,No,64,Yes,No,Month-to-month,Yes,Mailed check,18.0,1019.38,No
+C01141,Female,0,Yes,No,70,Yes,DSL,Month-to-month,Yes,Credit card (automatic),88.12,6045.47,No
+C01142,Male,0,Yes,No,14,Yes,No,Two year,Yes,Credit card (automatic),30.49,393.42,No
+C01143,Male,1,Yes,Yes,51,Yes,Fiber optic,Two year,No,Mailed check,98.62,4924.15,No
+C01144,Female,0,No,No,21,Yes,DSL,One year,Yes,Credit card (automatic),77.88,1607.66,Yes
+C01145,Female,0,Yes,No,72,Yes,Fiber optic,One year,Yes,Credit card (automatic),91.52,6722.64,No
+C01146,Male,0,No,No,18,Yes,DSL,Month-to-month,No,Credit card (automatic),70.86,1165.19,No
+C01147,Male,0,Yes,No,21,Yes,Fiber optic,One year,Yes,Electronic check,106.66,2217.25,No
+C01148,Male,0,No,Yes,52,Yes,Fiber optic,Month-to-month,Yes,Electronic check,82.03,4436.14,No
+C01149,Male,0,Yes,No,57,Yes,DSL,Two year,No,Mailed check,35.62,2062.99,No
+C01150,Female,0,Yes,No,9,No,No,Two year,No,Credit card (automatic),51.22,431.56,Yes
+C01151,Male,0,Yes,No,40,Yes,DSL,Month-to-month,No,Electronic check,51.77,2058.25,No
+C01152,Female,1,No,No,25,Yes,Fiber optic,Two year,Yes,Electronic check,53.89,1381.6,No
+C01153,Male,0,No,No,44,Yes,DSL,Two year,No,Electronic check,46.44,2179.02,No
+C01154,Female,0,Yes,Yes,40,No,DSL,Month-to-month,Yes,Electronic check,79.08,3120.73,No
+C01155,Male,0,No,No,71,No,Fiber optic,Two year,No,Credit card (automatic),84.59,5945.28,No
+C01156,Female,0,No,No,68,Yes,No,Month-to-month,Yes,Bank transfer (automatic),18.0,1113.7,No
+C01157,Male,1,Yes,No,47,Yes,DSL,Month-to-month,Yes,Bank transfer (automatic),62.41,2941.52,No
+C01158,Female,1,Yes,No,49,Yes,No,Month-to-month,Yes,Mailed check,66.23,3132.82,No
+C01159,Female,1,No,No,65,Yes,DSL,One year,Yes,Bank transfer (automatic),60.72,3909.7,No
+C01160,Male,0,No,No,13,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),82.86,1004.49,No
+C01161,Female,0,No,No,52,Yes,Fiber optic,Two year,Yes,Bank transfer (automatic),113.07,5965.57,No
+C01162,Male,0,Yes,No,56,Yes,DSL,Month-to-month,Yes,Credit card (automatic),91.89,5105.17,No
+C01163,Male,0,Yes,Yes,9,No,No,Month-to-month,No,Bank transfer (automatic),62.54,594.61,Yes
+C01164,Male,0,Yes,No,64,Yes,Fiber optic,One year,Yes,Mailed check,18.0,1023.67,No
+C01165,Female,0,Yes,No,51,No,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),120.0,6130.52,No
+C01166,Female,1,No,No,25,Yes,Fiber optic,One year,No,Credit card (automatic),102.91,2476.5,No
+C01167,Female,0,Yes,No,35,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),120.0,4165.95,Yes
+C01168,Male,0,Yes,No,35,Yes,Fiber optic,Two year,No,Mailed check,67.44,2537.3,No
+C01169,Male,0,Yes,No,67,Yes,No,One year,Yes,Bank transfer (automatic),18.0,1280.57,No
+C01170,Male,0,Yes,No,70,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),87.18,6092.33,No
+C01171,Male,0,No,Yes,58,No,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),80.12,4902.88,No
+C01172,Female,0,Yes,No,47,Yes,Fiber optic,Month-to-month,Yes,Bank transfer (automatic),103.34,4783.77,Yes
+C01173,Female,1,No,No,7,Yes,Fiber optic,Two year,No,Mailed check,113.87,890.31,No
+C01174,Female,0,Yes,No,66,Yes,Fiber optic,One year,Yes,Credit card (automatic),84.82,5475.51,No
+C01175,Female,0,Yes,No,9,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),80.98,709.31,No
+C01176,Female,0,Yes,No,12,Yes,Fiber optic,Month-to-month,No,Electronic check,100.07,1093.02,No
+C01177,Female,0,No,Yes,5,Yes,Fiber optic,Two year,Yes,Electronic check,80.59,423.53,No
+C01178,Female,0,Yes,No,69,Yes,No,Month-to-month,No,Electronic check,28.5,1970.98,No
+C01179,Female,0,Yes,Yes,36,Yes,No,One year,No,Mailed check,62.93,2240.87,No
+C01180,Male,0,No,No,17,Yes,Fiber optic,One year,Yes,Electronic check,118.49,2101.69,Yes
+C01181,Male,0,No,No,5,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),114.1,525.13,No
+C01182,Male,0,Yes,No,30,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),82.79,2509.85,No
+C01183,Female,0,No,No,52,Yes,DSL,Month-to-month,Yes,Electronic check,18.51,1028.16,No
+C01184,Female,0,No,No,72,Yes,Fiber optic,Month-to-month,Yes,Credit card (automatic),83.29,5878.22,No
+C01185,Female,1,Yes,No,40,Yes,DSL,Two year,Yes,Electronic check,53.05,2062.13,No
+C01186,Female,0,No,No,44,Yes,DSL,One year,Yes,Credit card (automatic),68.76,3029.75,No
+C01187,Male,0,Yes,No,61,Yes,No,Two year,No,Mailed check,20.22,1283.83,No
+C01188,Male,1,Yes,No,65,Yes,No,Month-to-month,Yes,Electronic check,36.48,2484.9,No
+C01189,Female,0,No,Yes,20,No,Fiber optic,Month-to-month,Yes,Mailed check,61.02,1203.13,No
+C01190,Female,0,Yes,No,72,Yes,DSL,One year,Yes,Credit card (automatic),39.98,2853.24,No
+C01191,Female,0,No,No,37,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),117.57,4280.28,No
+C01192,Female,0,No,No,67,No,Fiber optic,Month-to-month,No,Electronic check,62.76,4231.32,No
+C01193,Male,0,Yes,Yes,8,Yes,Fiber optic,Month-to-month,No,Credit card (automatic),87.01,672.31,Yes
+C01194,Male,1,Yes,Yes,7,Yes,No,One year,No,Mailed check,60.86,404.1,No
+C01195,Male,0,Yes,No,64,Yes,DSL,One year,No,Mailed check,94.86,6063.53,No
+C01196,Male,0,No,No,49,Yes,DSL,Month-to-month,No,Electronic check,,4545.76,No
+C01197,Male,0,Yes,No,12,Yes,DSL,Two year,No,Credit card (automatic),79.57,909.74,No
+C01198,Male,0,Yes,No,65,Yes,DSL,Month-to-month,No,Credit card (automatic),90.1,,No
+C01199,Male,0,No,No,7,Yes,Fiber optic,Month-to-month,No,Bank transfer (automatic),120.0,874.54,Yes
